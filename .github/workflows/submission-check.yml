@@ -1,0 +1,25 @@
+name: Submission review
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check public submission files and reviewed artifacts
+        run: python -B tests/check_submission.py
+      - name: Validate Compose without exposing credentials
+        env:
+          POSTGRES_PASSWORD: ci-placeholder
+          STRESS_DB_PASSWORD: ci-placeholder
+          AIRFLOW_DB_PASSWORD: ci-placeholder
+          AIRFLOW_JWT_SECRET: ci-placeholder
+        run: docker compose config --quiet

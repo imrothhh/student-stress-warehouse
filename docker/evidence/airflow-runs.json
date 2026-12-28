@@ -1,0 +1,92 @@
+[
+  {
+    "run": {
+      "dag_id": "student_stress_daily",
+      "run_id": "compose_verification_20261225",
+      "state": "success",
+      "run_after": "2026-12-25T05:13:04.580443+00:00",
+      "logical_date": "",
+      "start_date": "2026-12-25T05:13:28.158194+00:00",
+      "end_date": "2026-12-25T05:13:56.214581+00:00"
+    },
+    "tasks": [
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "",
+        "task_id": "validate_sources",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:28.204196+00:00",
+        "end_date": "2026-12-25T05:13:31.376338+00:00"
+      },
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "",
+        "task_id": "load_and_publish",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:32.162381+00:00",
+        "end_date": "2026-12-25T05:13:39.473967+00:00"
+      },
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "",
+        "task_id": "reconcile_warehouse",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:40.312377+00:00",
+        "end_date": "2026-12-25T05:13:43.308345+00:00"
+      },
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "",
+        "task_id": "refresh_analytics",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:43.416068+00:00",
+        "end_date": "2026-12-25T05:13:55.679239+00:00"
+      }
+    ]
+  },
+  {
+    "run": {
+      "dag_id": "student_stress_daily",
+      "run_id": "scheduled__2026-12-25T00:00:00+00:00",
+      "state": "success",
+      "run_after": "2026-12-25T00:00:00+00:00",
+      "logical_date": "2026-12-24T00:00:00+00:00",
+      "start_date": "2026-12-25T05:12:56.355266+00:00",
+      "end_date": "2026-12-25T05:13:27.084475+00:00"
+    },
+    "tasks": [
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "2026-12-24T00:00:00+00:00",
+        "task_id": "validate_sources",
+        "state": "success",
+        "start_date": "2026-12-25T05:12:56.958984+00:00",
+        "end_date": "2026-12-25T05:13:03.960121+00:00"
+      },
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "2026-12-24T00:00:00+00:00",
+        "task_id": "load_and_publish",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:04.527679+00:00",
+        "end_date": "2026-12-25T05:13:10.731631+00:00"
+      },
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "2026-12-24T00:00:00+00:00",
+        "task_id": "reconcile_warehouse",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:11.423303+00:00",
+        "end_date": "2026-12-25T05:13:12.182240+00:00"
+      },
+      {
+        "dag_id": "student_stress_daily",
+        "logical_date": "2026-12-24T00:00:00+00:00",
+        "task_id": "refresh_analytics",
+        "state": "success",
+        "start_date": "2026-12-25T05:13:13.367005+00:00",
+        "end_date": "2026-12-25T05:13:26.924560+00:00"
+      }
+    ]
+  }
+]

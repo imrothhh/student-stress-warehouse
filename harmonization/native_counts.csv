@@ -1,0 +1,878 @@
+﻿Field,Native response for display,Release count,Valid panel count,Valid panel denominator
+A02,high school,29,0,100
+A02,post-graduate,11,0,100
+A02,undergraduate,100,100,100
+A03,1,13,7,100
+A03,2,24,18,100
+A03,3,57,43,100
+A03,4,32,20,100
+A03,5,14,12,100
+A04,1,17,14,100
+A04,2,24,20,100
+A04,3,44,32,100
+A04,4,27,15,100
+A04,5,28,19,100
+A05,Noisy,32,18,99
+A05,Peaceful,69,49,99
+A05,disrupted,38,32,99
+A06,Analyze the situation and handle it with intellect,87,65,100
+A06,Emotional breakdown (crying a lot),32,20,100
+A06,"Social support (friends, family)",21,15,100
+A07,No,123,85,94
+A07,Yes,10,9,94
+A08,1,6,4,100
+A08,2,17,13,100
+A08,3,40,25,100
+A08,4,56,43,100
+A08,5,21,15,100
+A09,1,6,4,100
+A09,2,9,8,100
+A09,3,36,26,100
+A09,4,56,39,100
+A09,5,33,23,100
+B01,19,488,488,3000
+B01,20,491,491,3000
+B01,21,526,526,3000
+B01,22,480,480,3000
+B01,23,506,506,3000
+B01,24,509,509,3000
+B02,Female,1538,1538,3000
+B02,Male,1462,1462,3000
+B03,0,307,307,3000
+B03,1,271,271,3000
+B03,2,312,312,3000
+B03,3,310,310,3000
+B03,4,319,319,3000
+B03,5,293,293,3000
+B03,6,317,317,3000
+B03,7,274,274,3000
+B03,8,293,293,3000
+B03,9,304,304,3000
+B05,No,1545,1545,3000
+B05,Yes,1455,1455,3000
+B06,1,342,342,3000
+B06,2,315,315,3000
+B06,3,327,327,3000
+B06,4,332,332,3000
+B06,5,345,345,3000
+B06,6,321,321,3000
+B06,7,357,357,3000
+B06,8,303,303,3000
+B06,9,358,358,3000
+B07,1,349,349,3000
+B07,2,338,338,3000
+B07,3,299,299,3000
+B07,4,346,346,3000
+B07,5,340,340,3000
+B07,6,318,318,3000
+B07,7,328,328,3000
+B07,8,360,360,3000
+B07,9,322,322,3000
+B08,4,456,456,3000
+B08,5,540,540,3000
+B08,6,492,492,3000
+B08,7,505,505,3000
+B08,8,517,517,3000
+B08,9,490,490,3000
+B09,No,1551,1551,3000
+B09,Yes,1449,1449,3000
+B10,0,376,376,3000
+B10,1,363,363,3000
+B10,2,395,395,3000
+B10,3,382,382,3000
+B10,4,380,380,3000
+B10,5,374,374,3000
+B10,6,338,338,3000
+B10,7,392,392,3000
+B11,1,311,311,3000
+B11,10,261,261,3000
+B11,11,256,256,3000
+B11,2,263,263,3000
+B11,3,286,286,3000
+B11,4,264,264,3000
+B11,5,265,265,3000
+B11,6,268,268,3000
+B11,7,251,251,3000
+B11,8,287,287,3000
+B11,9,288,288,3000
+B12,High,608,608,3000
+B12,Low,1059,1059,3000
+B12,Medium,1333,1333,3000
+B13,1,332,332,3000
+B13,2,345,345,3000
+B13,3,316,316,3000
+B13,4,339,339,3000
+B13,5,337,337,3000
+B13,6,343,343,3000
+B13,7,331,331,3000
+B13,8,347,347,3000
+B13,9,310,310,3000
+B14,1,312,312,3000
+B14,2,335,335,3000
+B14,3,361,361,3000
+B14,4,312,312,3000
+B14,5,316,316,3000
+B14,6,354,354,3000
+B14,7,343,343,3000
+B14,8,340,340,3000
+B14,9,327,327,3000
+B15,1,329,329,3000
+B15,2,320,320,3000
+B15,3,360,360,3000
+B15,4,327,327,3000
+B15,5,323,323,3000
+B15,6,333,333,3000
+B15,7,352,352,3000
+B15,8,334,334,3000
+B15,9,322,322,3000
+B16,National University,1000,1000,3000
+B16,Private University,997,997,3000
+B16,Public University,1003,1003,3000
+B18,High,326,326,3000
+B18,Low,1243,1243,3000
+B18,Medium,1431,1431,3000
+C02,18,48,48,300
+C02,19,36,36,300
+C02,21,78,78,300
+C02,22,25,25,300
+C02,23,39,39,300
+C02,24,21,21,300
+C02,25,23,23,300
+C02,27,14,14,300
+C02,28,12,12,300
+C02,34,3,3,300
+C02,35,1,1,300
+C03,Female,155,155,300
+C03,Male,145,145,300
+C04,Off-Campus,100,100,300
+C04,On-Campus,125,125,300
+C04,With Family,75,75,300
+C06,1,93,93,300
+C06,2,52,52,300
+C06,3,57,57,300
+C06,4,51,51,300
+C06,5,47,47,300
+C07,BBA,29,29,300
+C07,CIVIL,32,32,300
+C07,CSE,48,48,300
+C07,EEE,44,44,300
+C07,LLB,64,64,300
+C07,NFE,51,51,300
+C07,Pharmacy,32,32,300
+C08,1,20,20,300
+C08,2,85,85,300
+C08,3,104,104,300
+C08,4,91,91,300
+C09,1,105,105,300
+C09,2,46,46,300
+C09,3,70,70,300
+C09,4,38,38,300
+C09,5,41,41,300
+C10,1,118,118,300
+C10,2,57,57,300
+C10,3,63,63,300
+C10,4,28,28,300
+C10,5,34,34,300
+C11,1,103,103,300
+C11,2,49,49,300
+C11,3,68,68,300
+C11,4,45,45,300
+C11,5,35,35,300
+C12,Always,55,55,300
+C12,Never,58,58,300
+C12,Often,60,60,300
+C12,Rarely,67,67,300
+C12,Sometimes,60,60,300
+C13,Frequently,34,34,300
+C13,Never,174,174,300
+C13,Occasionally,92,92,300
+C14,No,218,218,300
+C14,Yes,82,82,300
+C15,High,90,90,300
+C15,Low,69,69,300
+C15,Moderate,141,141,300
+C16,Always,130,130,300
+C16,Never,7,7,300
+C16,Often,70,70,300
+C16,Rarely,19,19,300
+C16,Sometimes,74,74,300
+C17,5-6 hrs,159,159,300
+C17,7-8 hrs,88,88,300
+C17,<5 hrs,40,40,300
+C17,>8 hrs,13,13,300
+C18,10-11 PM,9,9,300
+C18,11-12 AM,28,28,300
+C18,After 12 AM,257,257,300
+C18,Before 10 PM,6,6,300
+C19,Average,115,115,300
+C19,Good,159,159,300
+C19,Poor,26,26,300
+C20,Almost Always,49,49,300
+C20,Never,55,55,300
+C20,Often,30,30,300
+C20,Rarely,71,71,300
+C20,Sometimes,95,95,300
+C21,No,23,23,300
+C21,Yes,277,277,300
+C22,No,228,228,300
+C22,Yes,72,72,300
+C23,Always,17,17,300
+C23,Never,130,130,300
+C23,Often,48,48,300
+C23,Rarely,105,105,300
+C24,1-2 hrs,74,74,300
+C24,2-3 hrs,57,57,300
+C24,3-4 hrs,43,43,300
+C24,<1 hrs,66,66,300
+C24,>4 hrs,60,60,300
+C25,High,57,57,300
+C25,Low,74,74,300
+C25,Moderate,169,169,300
+C26,Average,184,184,300
+C26,Good,51,51,300
+C26,Poor,65,65,300
+C27,Frequently,10,10,300
+C27,Never,246,246,300
+C27,Occasionally,44,44,300
+C28,No,285,285,300
+C28,Yes,15,15,300
+C29,No,47,47,300
+C29,Yes,253,253,300
+C30,No,203,203,300
+C30,Yes,97,97,300
+C31,No Impact,90,90,300
+C31,Somewhat Negative,60,60,300
+C31,Somewhat Positive,61,61,300
+C31,Very Negative,18,18,300
+C31,Very Positive,71,71,300
+D01,18-23,686,618,847
+D01,24-29,261,212,847
+D01,<18,18,7,847
+D01,>29,35,10,847
+D02,Female,265,231,847
+D02,Male,735,616,847
+D03,Postgraduate,153,0,847
+D03,Undergraduate,847,847,847
+D04,Business & Commerce,39,18,847
+D04,Computer Science & IT,826,730,847
+D04,Engineering & Technology,52,40,847
+D04,Medical & Health Sciences,15,11,847
+D04,Natural Sciences,26,21,847
+D04,Social Sciences & Humanities,42,27,847
+D05,1,279,221,847
+D05,2,272,218,847
+D05,3,194,181,847
+D05,4,255,227,847
+D06,2.50–2.99,137,113,847
+D06,3.00–3.49,384,326,847
+D06,3.50–3.74,250,226,847
+D06,3.75–4.00,189,155,847
+D06,Below 2.50,40,27,847
+D07,100000–149999,70,61,847
+D07,30000–59999,385,333,847
+D07,60000–99999,163,140,847
+D07,<30000,349,289,847
+D07,>150000,33,24,847
+D08,1–2,343,281,847
+D08,3–4,367,324,847
+D08,5–6,106,84,847
+D08,<1,146,124,847
+D08,>6,38,34,847
+D09,1–2,303,259,847
+D09,3–4,352,304,847
+D09,5–6,172,146,847
+D09,<1,74,49,847
+D09,>6,99,89,847
+D10,5–6,297,252,847
+D10,6–7,340,289,847
+D10,7–8,236,200,847
+D10,<5,71,60,847
+D10,>8,56,46,847
+D11,<20,183,147,847
+D11,>=20,73,48,847
+D11,No,744,652,847
+D12,Agree,149,126,847
+D12,Disagree,280,225,847
+D12,Neutral,299,259,847
+D12,Slightly agree,155,137,847
+D12,Slightly disagree,117,100,847
+D13,Agree,217,178,847
+D13,Disagree,191,153,847
+D13,Neutral,273,238,847
+D13,Slightly agree,135,121,847
+D13,Slightly disagree,184,157,847
+D14,Agree,232,195,847
+D14,Disagree,106,89,847
+D14,Neutral,279,230,847
+D14,Slightly agree,256,222,847
+D14,Slightly disagree,127,111,847
+D15,Agree,326,269,847
+D15,Disagree,155,127,847
+D15,Neutral,176,150,847
+D15,Slightly agree,197,168,847
+D15,Slightly disagree,146,133,847
+D16,Agree,108,92,847
+D16,Disagree,141,113,847
+D16,Neutral,348,309,847
+D16,Slightly agree,235,188,847
+D16,Slightly disagree,168,145,847
+D17,Agree,364,305,847
+D17,Disagree,91,77,847
+D17,Neutral,240,206,847
+D17,Slightly agree,184,155,847
+D17,Slightly disagree,121,104,847
+D18,Agree,329,274,847
+D18,Disagree,102,88,847
+D18,Neutral,235,202,847
+D18,Slightly agree,241,206,847
+D18,Slightly disagree,93,77,847
+D19,Agree,169,144,847
+D19,Disagree,384,323,847
+D19,Neutral,155,126,847
+D19,Slightly agree,137,117,847
+D19,Slightly disagree,155,137,847
+D20,Agree,362,307,847
+D20,Disagree,85,69,847
+D20,Neutral,209,174,847
+D20,Slightly agree,234,201,847
+D20,Slightly disagree,110,96,847
+D21,Agree,153,124,847
+D21,Disagree,180,159,847
+D21,Neutral,261,222,847
+D21,Slightly agree,198,163,847
+D21,Slightly disagree,208,179,847
+D22,Agree,317,269,847
+D22,Disagree,103,79,847
+D22,Neutral,261,232,847
+D22,Slightly agree,185,156,847
+D22,Slightly disagree,134,111,847
+D23,Agree,16,14,847
+D23,Disagree,750,631,847
+D23,Neutral,87,72,847
+D23,Slightly agree,31,26,847
+D23,Slightly disagree,116,104,847
+D24,Agree,393,327,847
+D24,Disagree,50,42,847
+D24,Neutral,199,172,847
+D24,Slightly agree,288,247,847
+D24,Slightly disagree,70,59,847
+D25,Agree,422,352,847
+D25,Disagree,66,61,847
+D25,Neutral,178,146,847
+D25,Slightly agree,251,216,847
+D25,Slightly disagree,83,72,847
+D26,Agree,436,368,847
+D26,Disagree,27,21,847
+D26,Neutral,214,185,847
+D26,Slightly agree,271,228,847
+D26,Slightly disagree,52,45,847
+D27,Agree,365,295,847
+D27,Disagree,98,88,847
+D27,Neutral,193,164,847
+D27,Slightly agree,221,191,847
+D27,Slightly disagree,123,109,847
+D28,Agree,521,438,847
+D28,Disagree,27,19,847
+D28,Neutral,142,126,847
+D28,Slightly agree,270,232,847
+D28,Slightly disagree,40,32,847
+D29,Agree,246,215,847
+D29,Disagree,191,160,847
+D29,Neutral,189,168,847
+D29,Slightly agree,221,175,847
+D29,Slightly disagree,153,129,847
+D30,Agree,146,121,847
+D30,Disagree,235,201,847
+D30,Neutral,265,228,847
+D30,Slightly agree,151,131,847
+D30,Slightly disagree,203,166,847
+D31,Agree,72,60,847
+D31,Disagree,403,326,847
+D31,Neutral,212,185,847
+D31,Slightly agree,82,71,847
+D31,Slightly disagree,231,205,847
+D32,Agree,147,117,847
+D32,Disagree,215,184,847
+D32,Neutral,306,267,847
+D32,Slightly agree,160,137,847
+D32,Slightly disagree,172,142,847
+D33,Agree,132,112,847
+D33,Disagree,206,165,847
+D33,Neutral,289,249,847
+D33,Slightly agree,137,122,847
+D33,Slightly disagree,236,199,847
+D34,Agree,186,159,847
+D34,Disagree,146,125,847
+D34,Neutral,271,229,847
+D34,Slightly agree,209,171,847
+D34,Slightly disagree,188,163,847
+D35,Agree,227,193,847
+D35,Disagree,170,142,847
+D35,Neutral,231,196,847
+D35,Slightly agree,201,164,847
+D35,Slightly disagree,171,152,847
+D36,Agree,318,269,847
+D36,Disagree,40,32,847
+D36,Neutral,290,248,847
+D36,Slightly agree,274,233,847
+D36,Slightly disagree,78,65,847
+D37,Agree,316,255,847
+D37,Disagree,96,86,847
+D37,Neutral,250,216,847
+D37,Slightly agree,217,184,847
+D37,Slightly disagree,121,106,847
+D38,Agree,534,450,847
+D38,Disagree,26,22,847
+D38,Neutral,203,171,847
+D38,Slightly agree,192,168,847
+D38,Slightly disagree,45,36,847
+D39,Agree,206,176,847
+D39,Disagree,244,212,847
+D39,Neutral,204,164,847
+D39,Slightly agree,169,143,847
+D39,Slightly disagree,177,152,847
+D40,Agree,281,229,847
+D40,Disagree,181,156,847
+D40,Neutral,209,186,847
+D40,Slightly agree,168,142,847
+D40,Slightly disagree,161,134,847
+D41,Agree,74,61,847
+D41,Disagree,430,361,847
+D41,Neutral,178,149,847
+D41,Slightly agree,72,60,847
+D41,Slightly disagree,246,216,847
+D42,Agree,165,143,847
+D42,Disagree,278,223,847
+D42,Neutral,244,214,847
+D42,Slightly agree,141,117,847
+D42,Slightly disagree,172,150,847
+D43,Agree,172,146,847
+D43,Disagree,142,113,847
+D43,Neutral,302,265,847
+D43,Slightly agree,193,166,847
+D43,Slightly disagree,191,157,847
+D44,Agree,605,510,847
+D44,Disagree,30,24,847
+D44,Neutral,153,133,847
+D44,Slightly agree,172,145,847
+D44,Slightly disagree,40,35,847
+D45,Agree,250,209,847
+D45,Disagree,142,118,847
+D45,Neutral,271,232,847
+D45,Slightly agree,197,170,847
+D45,Slightly disagree,140,118,847
+D46,Agree,299,251,847
+D46,Disagree,56,43,847
+D46,Neutral,260,218,847
+D46,Slightly agree,304,271,847
+D46,Slightly disagree,81,64,847
+D47,Agree,359,297,847
+D47,Disagree,102,86,847
+D47,Neutral,239,209,847
+D47,Slightly agree,176,149,847
+D47,Slightly disagree,124,106,847
+D48,Agree,307,262,847
+D48,Disagree,74,61,847
+D48,Neutral,260,221,847
+D48,Slightly agree,258,218,847
+D48,Slightly disagree,101,85,847
+D49,Agree,136,116,847
+D49,Disagree,339,284,847
+D49,Neutral,187,161,847
+D49,Slightly agree,141,115,847
+D49,Slightly disagree,197,171,847
+D50,Agree,221,183,847
+D50,Disagree,266,228,847
+D50,Neutral,215,181,847
+D50,Slightly agree,149,131,847
+D50,Slightly disagree,149,124,847
+D51,Agree,83,69,847
+D51,Disagree,318,267,847
+D51,Neutral,296,256,847
+D51,Slightly agree,110,89,847
+D51,Slightly disagree,193,166,847
+D52,Agree,223,187,847
+D52,Disagree,199,164,847
+D52,Neutral,269,234,847
+D52,Slightly agree,151,128,847
+D52,Slightly disagree,158,134,847
+D53,Agree,416,348,847
+D53,Disagree,39,32,847
+D53,Neutral,189,164,847
+D53,Slightly agree,298,255,847
+D53,Slightly disagree,58,48,847
+D54,Agree,233,195,847
+D54,Disagree,121,100,847
+D54,Neutral,275,236,847
+D54,Slightly agree,212,178,847
+D54,Slightly disagree,159,138,847
+D55,Agree,187,156,847
+D55,Disagree,212,175,847
+D55,Neutral,234,200,847
+D55,Slightly agree,170,143,847
+D55,Slightly disagree,197,173,847
+D56,Agree,469,388,847
+D56,Disagree,25,21,847
+D56,Neutral,166,143,847
+D56,Slightly agree,286,243,847
+D56,Slightly disagree,54,52,847
+D57,Agree,538,442,847
+D57,Disagree,49,44,847
+D57,Neutral,169,144,847
+D57,Slightly agree,181,162,847
+D57,Slightly disagree,63,55,847
+D58,Agree,340,297,847
+D58,Disagree,75,56,847
+D58,Neutral,267,220,847
+D58,Slightly agree,249,216,847
+D58,Slightly disagree,69,58,847
+D59,Agree,531,443,847
+D59,Disagree,27,23,847
+D59,Neutral,141,114,847
+D59,Slightly agree,247,223,847
+D59,Slightly disagree,54,44,847
+D60,Agree,210,178,847
+D60,Disagree,206,175,847
+D60,Neutral,245,207,847
+D60,Slightly agree,160,132,847
+D60,Slightly disagree,179,155,847
+D61,Agree,354,290,847
+D61,Disagree,59,48,847
+D61,Neutral,259,225,847
+D61,Slightly agree,253,222,847
+D61,Slightly disagree,75,62,847
+D62,Agree,296,252,847
+D62,Disagree,52,46,847
+D62,Neutral,178,156,847
+D62,Strongly agree,427,355,847
+D62,Strongly disagree,47,38,847
+D63,Agree,287,240,847
+D63,Disagree,45,38,847
+D63,Neutral,163,143,847
+D63,Strongly agree,476,399,847
+D63,Strongly disagree,29,27,847
+D64,Agree,306,261,847
+D64,Disagree,91,73,847
+D64,Neutral,286,248,847
+D64,Strongly agree,261,220,847
+D64,Strongly disagree,56,45,847
+D65,Agree,284,234,847
+D65,Disagree,143,121,847
+D65,Neutral,237,201,847
+D65,Strongly agree,252,221,847
+D65,Strongly disagree,84,70,847
+D66,Agree,238,207,847
+D66,Disagree,189,156,847
+D66,Neutral,227,198,847
+D66,Strongly agree,181,149,847
+D66,Strongly disagree,165,137,847
+D67,Agree,161,129,847
+D67,Disagree,168,140,847
+D67,Neutral,374,323,847
+D67,Strongly agree,101,80,847
+D67,Strongly disagree,196,175,847
+D68,Agree,134,114,847
+D68,Disagree,171,141,847
+D68,Neutral,161,131,847
+D68,Strongly agree,144,117,847
+D68,Strongly disagree,390,344,847
+D69,Agree,224,196,847
+D69,Disagree,134,111,847
+D69,Neutral,229,191,847
+D69,Strongly agree,241,202,847
+D69,Strongly disagree,172,147,847
+D70,Agree,86,71,847
+D70,Disagree,202,168,847
+D70,Neutral,340,296,847
+D70,Strongly agree,83,65,847
+D70,Strongly disagree,289,247,847
+D71,Agree,291,246,847
+D71,Disagree,145,122,847
+D71,Neutral,264,218,847
+D71,Strongly agree,235,208,847
+D71,Strongly disagree,65,53,847
+D72,Agree,270,228,847
+D72,Disagree,177,141,847
+D72,Neutral,306,264,847
+D72,Strongly agree,169,150,847
+D72,Strongly disagree,78,64,847
+D73,Agree,263,215,847
+D73,Disagree,210,177,847
+D73,Neutral,197,177,847
+D73,Strongly agree,185,151,847
+D73,Strongly disagree,145,127,847
+D74,Agree,185,162,847
+D74,Disagree,171,146,847
+D74,Neutral,217,185,847
+D74,Strongly agree,183,147,847
+D74,Strongly disagree,244,207,847
+D75,Agree,248,213,847
+D75,Disagree,144,115,847
+D75,Neutral,255,219,847
+D75,Strongly agree,199,174,847
+D75,Strongly disagree,154,126,847
+D76,Agree,275,244,847
+D76,Disagree,148,119,847
+D76,Neutral,368,310,847
+D76,Strongly agree,124,106,847
+D76,Strongly disagree,85,68,847
+D77,Agree,231,202,847
+D77,Disagree,190,156,847
+D77,Neutral,289,248,847
+D77,Strongly agree,143,123,847
+D77,Strongly disagree,147,118,847
+D78,Agree,292,245,847
+D78,Disagree,123,101,847
+D78,Neutral,224,185,847
+D78,Strongly agree,270,237,847
+D78,Strongly disagree,91,79,847
+D79,Agree,246,202,847
+D79,Disagree,80,65,847
+D79,Neutral,163,147,847
+D79,Strongly agree,413,351,847
+D79,Strongly disagree,98,82,847
+D80,That’s me for sure,205,169,847
+D80,That’s my tendency,219,190,847
+D80,That’s not me for sure,245,203,847
+D80,That’s not my tendency,331,285,847
+D81,That’s me for sure,382,318,847
+D81,That’s my tendency,355,310,847
+D81,That’s not me for sure,79,67,847
+D81,That’s not my tendency,184,152,847
+D82,That’s me for sure,295,244,847
+D82,That’s my tendency,277,236,847
+D82,That’s not me for sure,182,157,847
+D82,That’s not my tendency,246,210,847
+D83,That’s me for sure,334,282,847
+D83,That’s my tendency,316,266,847
+D83,That’s not me for sure,121,104,847
+D83,That’s not my tendency,229,195,847
+D84,That’s me for sure,250,206,847
+D84,That’s my tendency,292,251,847
+D84,That’s not me for sure,180,150,847
+D84,That’s not my tendency,278,240,847
+D85,That’s me for sure,162,140,847
+D85,That’s my tendency,214,175,847
+D85,That’s not me for sure,320,266,847
+D85,That’s not my tendency,304,266,847
+D86,That’s me for sure,276,234,847
+D86,That’s my tendency,392,333,847
+D86,That’s not me for sure,105,88,847
+D86,That’s not my tendency,227,192,847
+D87,That’s me for sure,251,216,847
+D87,That’s my tendency,234,193,847
+D87,That’s not me for sure,271,234,847
+D87,That’s not my tendency,244,204,847
+D88,That’s me for sure,263,220,847
+D88,That’s my tendency,247,209,847
+D88,That’s not me for sure,196,167,847
+D88,That’s not my tendency,294,251,847
+D89,That’s me for sure,160,131,847
+D89,That’s my tendency,270,235,847
+D89,That’s not me for sure,242,197,847
+D89,That’s not my tendency,328,284,847
+D90,That’s me for sure,249,206,847
+D90,That’s my tendency,305,257,847
+D90,That’s not me for sure,187,161,847
+D90,That’s not my tendency,259,223,847
+D91,That’s me for sure,308,262,847
+D91,That’s my tendency,414,348,847
+D91,That’s not me for sure,85,77,847
+D91,That’s not my tendency,193,160,847
+D92,That’s me for sure,229,181,847
+D92,That’s my tendency,274,237,847
+D92,That’s not me for sure,193,169,847
+D92,That’s not my tendency,304,260,847
+D93,That’s me for sure,280,236,847
+D93,That’s my tendency,365,310,847
+D93,That’s not me for sure,128,112,847
+D93,That’s not my tendency,227,189,847
+D94,That’s me for sure,262,217,847
+D94,That’s my tendency,319,267,847
+D94,That’s not me for sure,185,161,847
+D94,That’s not my tendency,234,202,847
+D95,That’s me for sure,201,163,847
+D95,That’s my tendency,270,227,847
+D95,That’s not me for sure,202,175,847
+D95,That’s not my tendency,327,282,847
+E01,Female,368,0,0
+E01,Male,242,0,0
+E03,Married,63,0,0
+E03,Single,547,0,0
+E04,Master student,6,0,0
+E04,PhD student,1,0,0
+E04,Stage 1,73,0,0
+E04,Stage 2,174,0,0
+E04,Stage 3,180,0,0
+E04,Stage 4,176,0,0
+E05,Always,254,0,0
+E05,Never,20,0,0
+E05,Often,135,0,0
+E05,Rarely,54,0,0
+E05,Sometimes,147,0,0
+E06,Always,158,0,0
+E06,Never,41,0,0
+E06,Often,161,0,0
+E06,Rarely,78,0,0
+E06,Sometimes,172,0,0
+E07,Always,136,0,0
+E07,Never,29,0,0
+E07,Often,125,0,0
+E07,Rarely,90,0,0
+E07,Sometimes,230,0,0
+E08,Always,173,0,0
+E08,Never,27,0,0
+E08,Often,143,0,0
+E08,Rarely,81,0,0
+E08,Sometimes,186,0,0
+E09,Always,204,0,0
+E09,Never,47,0,0
+E09,Often,147,0,0
+E09,Rarely,80,0,0
+E09,Sometimes,132,0,0
+E10,Always,264,0,0
+E10,Never,34,0,0
+E10,Often,125,0,0
+E10,Rarely,66,0,0
+E10,Sometimes,121,0,0
+E11,Always,106,0,0
+E11,Never,86,0,0
+E11,Often,118,0,0
+E11,Rarely,115,0,0
+E11,Sometimes,185,0,0
+E12,Always,194,0,0
+E12,Never,37,0,0
+E12,Often,165,0,0
+E12,Rarely,79,0,0
+E12,Sometimes,135,0,0
+E13,Always,179,0,0
+E13,Never,93,0,0
+E13,Often,105,0,0
+E13,Rarely,100,0,0
+E13,Sometimes,133,0,0
+E14,Always,121,0,0
+E14,Never,138,0,0
+E14,Often,114,0,0
+E14,Rarely,114,0,0
+E14,Sometimes,123,0,0
+E15,Always,65,0,0
+E15,Never,249,0,0
+E15,Often,52,0,0
+E15,Rarely,111,0,0
+E15,Sometimes,133,0,0
+E16,Always,59,0,0
+E16,Never,288,0,0
+E16,Often,64,0,0
+E16,Rarely,96,0,0
+E16,Sometimes,103,0,0
+E17,Always,28,0,0
+E17,Never,320,0,0
+E17,Often,33,0,0
+E17,Rarely,120,0,0
+E17,Sometimes,109,0,0
+E18,Always,87,0,0
+E18,Never,131,0,0
+E18,Often,100,0,0
+E18,Rarely,125,0,0
+E18,Sometimes,167,0,0
+E19,Always,97,0,0
+E19,Never,157,0,0
+E19,Often,84,0,0
+E19,Rarely,111,0,0
+E19,Sometimes,161,0,0
+F03,0,558,0,0
+F03,1,542,0,0
+F05,0,32,0,0
+F05,1,331,0,0
+F05,2,181,0,0
+F05,3,287,0,0
+F05,4,140,0,0
+F05,5,129,0,0
+F06,1,300,0,0
+F06,2,300,0,0
+F06,3,500,0,0
+F07,0,34,0,0
+F07,1,328,0,0
+F07,2,188,0,0
+F07,3,170,0,0
+F07,4,188,0,0
+F07,5,192,0,0
+F08,0,43,0,0
+F08,1,179,0,0
+F08,2,325,0,0
+F08,3,139,0,0
+F08,4,287,0,0
+F08,5,127,0,0
+F09,0,36,0,0
+F09,1,188,0,0
+F09,2,313,0,0
+F09,3,289,0,0
+F09,4,137,0,0
+F09,5,137,0,0
+F10,0,29,0,0
+F10,1,176,0,0
+F10,2,346,0,0
+F10,3,327,0,0
+F10,4,189,0,0
+F10,5,33,0,0
+F11,0,33,0,0
+F11,1,184,0,0
+F11,2,348,0,0
+F11,3,180,0,0
+F11,4,184,0,0
+F11,5,171,0,0
+F12,0,40,0,0
+F12,1,173,0,0
+F12,2,335,0,0
+F12,3,190,0,0
+F12,4,173,0,0
+F12,5,189,0,0
+F13,0,28,0,0
+F13,1,185,0,0
+F13,2,348,0,0
+F13,3,169,0,0
+F13,4,188,0,0
+F13,5,182,0,0
+F14,0,37,0,0
+F14,1,185,0,0
+F14,2,333,0,0
+F14,3,275,0,0
+F14,4,142,0,0
+F14,5,128,0,0
+F15,0,42,0,0
+F15,1,190,0,0
+F15,2,353,0,0
+F15,3,183,0,0
+F15,4,192,0,0
+F15,5,140,0,0
+F16,0,30,0,0
+F16,1,327,0,0
+F16,2,199,0,0
+F16,3,173,0,0
+F16,4,185,0,0
+F16,5,186,0,0
+F17,0,88,0,0
+F17,1,412,0,0
+F17,2,142,0,0
+F17,3,458,0,0
+F18,0,37,0,0
+F18,1,181,0,0
+F18,2,355,0,0
+F18,3,172,0,0
+F18,4,174,0,0
+F18,5,181,0,0
+F19,0,34,0,0
+F19,1,184,0,0
+F19,2,332,0,0
+F19,3,178,0,0
+F19,4,198,0,0
+F19,5,174,0,0
+F20,0,39,0,0
+F20,1,335,0,0
+F20,2,167,0,0
+F20,3,199,0,0
+F20,4,187,0,0
+F20,5,173,0,0
+F21,0,373,0,0
+F21,1,358,0,0
+F21,2,369,0,0

@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-25T05:16:18.709052+00:00",
+  "checks": [
+    {
+      "test": "compose configuration",
+      "result": "pass"
+    },
+    {
+      "test": "postgres healthy",
+      "result": "pass"
+    },
+    {
+      "test": "airflow healthy",
+      "result": "pass"
+    },
+    {
+      "test": "dashboard healthy",
+      "result": "pass"
+    },
+    {
+      "test": "/_stcore/health",
+      "result": "pass"
+    },
+    {
+      "test": "/api/v2/monitor/health",
+      "result": "pass"
+    },
+    {
+      "test": "dashboard hash, publication and privacy gates",
+      "result": "pass"
+    },
+    {
+      "test": "dashboard has no raw survey mount, warehouse rows or database credentials",
+      "result": "pass"
+    },
+    {
+      "test": "Airflow DAG import",
+      "result": "pass"
+    }
+  ],
+  "deployment": "Ubuntu-24.04 WSL Docker Engine; independent Compose volumes"
+}

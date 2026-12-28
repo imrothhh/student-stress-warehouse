@@ -1,0 +1,7 @@
+﻿ID,Source,Input,Evidence panel,Eligible,Pending,Excluded,Basis,Scope note
+A,Student Academic Stress Real World Dataset,140,Explicit undergraduate,100,0,40,A02,"29 high school, 11 postgraduate"
+B,University Student Stress Dataset,3000,Publisher-reported undergraduate,3000,0,0,Release description only,Separate source panel
+C,"Academic Stress, Sleep Quality, and Lifestyle Factors Among University Students: A Cross-Sectional Dataset",300,Publisher-reported undergraduate,300,0,0,Release description only,Separate source panel
+D,"EduMind: An Open Survey Dataset on Big Five Personality Traits, Academic Stress, Academic Procrastination, and Academic Experiences among University Students in Bangladesh",1000,Explicit undergraduate,847,0,153,D03,153 postgraduate
+E,"Student Psychological Stress Survey Dataset (University of Anbar, Iraq)",610,Hold,0,603,7,E04,"603 pending, 6 master and 1 doctoral excluded"
+F,Student Stress Factors: A Comprehensive Analysis,1100,Excluded,0,0,1100,No degree evidence,"All 1,100 excluded"

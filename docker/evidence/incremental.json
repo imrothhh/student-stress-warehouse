@@ -1,0 +1,17 @@
+{
+  "replay_basis": "committed-release-batches",
+  "prefix": {
+    "fact_submission": 100,
+    "fact_answer": 700,
+    "fact_import": 1
+  },
+  "increment": {
+    "fact_submission": 4147,
+    "fact_answer": 80716,
+    "fact_import": 5
+  },
+  "retry_inserts": 0,
+  "kept_prior_version_on_failure": true,
+  "reconciled_checks": 27,
+  "answer_cells": 81416
+}

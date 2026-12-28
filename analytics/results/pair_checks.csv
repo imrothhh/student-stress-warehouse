@@ -1,0 +1,14 @@
+﻿check,observed,expected,result
+A03 by A09,100,100,pass
+A04 by A09,100,100,pass
+A05 by A09,99,99,pass
+A06 by A09,100,100,pass
+A08 by A09,100,100,pass
+C07 by C09,300,300,pass
+C08 by C09,300,300,pass
+C12 by C09,300,300,pass
+C15 by C09,300,300,pass
+C17 by C09,300,300,pass
+C19 by C09,300,300,pass
+C24 by C09,300,300,pass
+D05 by D78,847,847,pass

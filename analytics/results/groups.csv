@@ -1,0 +1,42 @@
+﻿field,outcome,factor,category,selected,denominator,pct,response
+A03,A09,Peer pressure,1–2,9,25,36.0,Rating 4 or 5
+A03,A09,Peer pressure,3,27,43,62.7907,Rating 4 or 5
+A03,A09,Peer pressure,4–5,26,32,81.25,Rating 4 or 5
+A04,A09,Academic pressure at home,1–2,14,34,41.1765,Rating 4 or 5
+A04,A09,Academic pressure at home,3,19,32,59.375,Rating 4 or 5
+A04,A09,Academic pressure at home,4–5,29,34,85.2941,Rating 4 or 5
+A05,A09,Study environment,Noisy,12,18,66.6667,Rating 4 or 5
+A05,A09,Study environment,Peaceful,25,49,51.0204,Rating 4 or 5
+A05,A09,Study environment,disrupted,24,32,75.0,Rating 4 or 5
+A06,A09,Coping choice,Analyze the situation and handle it with intellect,40,65,61.5385,Rating 4 or 5
+A06,A09,Coping choice,Emotional breakdown (crying a lot),13,20,65.0,Rating 4 or 5
+A06,A09,Coping choice,"Social support (friends, family)",9,15,60.0,Rating 4 or 5
+A08,A09,Academic competition,1–2,5,17,29.4118,Rating 4 or 5
+A08,A09,Academic competition,3,13,25,52.0,Rating 4 or 5
+A08,A09,Academic competition,4–5,44,58,75.8621,Rating 4 or 5
+C08,C09,Study year,1,5,20,25.0,Rating 4 or 5
+C08,C09,Study year,2,22,85,25.8824,Rating 4 or 5
+C08,C09,Study year,3,31,104,29.8077,Rating 4 or 5
+C08,C09,Study year,4,21,91,23.0769,Rating 4 or 5
+C12,C09,Feeling overwhelmed by workload,Never,14,58,24.1379,Rating 4 or 5
+C12,C09,Feeling overwhelmed by workload,Rarely,16,67,23.8806,Rating 4 or 5
+C12,C09,Feeling overwhelmed by workload,Sometimes,16,60,26.6667,Rating 4 or 5
+C12,C09,Feeling overwhelmed by workload,Often,18,60,30.0,Rating 4 or 5
+C12,C09,Feeling overwhelmed by workload,Always,15,55,27.2727,Rating 4 or 5
+C15,C09,Social support,Low,21,69,30.4348,Rating 4 or 5
+C15,C09,Social support,Moderate,33,141,23.4043,Rating 4 or 5
+C15,C09,Social support,High,25,90,27.7778,Rating 4 or 5
+C17,C09,Sleep duration per night,5-6 hrs,42,159,26.4151,Rating 4 or 5
+C17,C09,Sleep duration per night,7-8 hrs,22,88,25.0,Rating 4 or 5
+C19,C09,Sleep quality,Poor,8,26,30.7692,Rating 4 or 5
+C19,C09,Sleep quality,Average,38,115,33.0435,Rating 4 or 5
+C19,C09,Sleep quality,Good,33,159,20.7547,Rating 4 or 5
+C24,C09,Academic hours per day,<1 hrs,15,66,22.7273,Rating 4 or 5
+C24,C09,Academic hours per day,1-2 hrs,21,74,28.3784,Rating 4 or 5
+C24,C09,Academic hours per day,2-3 hrs,14,57,24.5614,Rating 4 or 5
+C24,C09,Academic hours per day,3-4 hrs,13,43,30.2326,Rating 4 or 5
+C24,C09,Academic hours per day,>4 hrs,16,60,26.6667,Rating 4 or 5
+D05,D78,Study year,1,119,221,53.8462,Agree or strongly agree
+D05,D78,Study year,2,138,218,63.3028,Agree or strongly agree
+D05,D78,Study year,3,107,181,59.116,Agree or strongly agree
+D05,D78,Study year,4,118,227,51.9824,Agree or strongly agree

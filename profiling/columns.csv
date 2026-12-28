@@ -1,0 +1,194 @@
+﻿Source,Position,Original heading,Inferred type,Blank,Distinct,Distinct trimmed,Min numeric,Max numeric,Max characters
+A,1,Timestamp,str,0,140,140,,,19
+A,2,Your Academic Stage,str,0,3,3,,,13
+A,3,Peer pressure,int64,0,5,5,1.0,5.0,1
+A,4,Academic pressure from your home,int64,0,5,5,1.0,5.0,1
+A,5,Study Environment,str,1,3,3,,,9
+A,6,What coping strategy you use as a student?,str,0,3,3,,,50
+A,7,"Do you have any bad habits like smoking, drinking on a daily basis?",str,0,3,3,,,17
+A,8,What would you rate the academic  competition in your student life,int64,0,5,5,1.0,5.0,1
+A,9,Rate your academic stress index ,int64,0,5,5,1.0,5.0,1
+B,1,Age,int64,0,6,6,19.0,24.0,2
+B,2,Gender,str,0,2,2,,,6
+B,3,Study_Hours,int64,0,10,10,0.0,9.0,1
+B,4,Class_Attendance,int64,0,60,60,40.0,99.0,2
+B,5,Tuition,str,0,2,2,,,3
+B,6,Exam_Frequency,int64,0,9,9,1.0,9.0,1
+B,7,Assignment_Load,int64,0,9,9,1.0,9.0,1
+B,8,Sleep_Hours,int64,0,6,6,4.0,9.0,1
+B,9,Physical_Exercise,str,0,2,2,,,3
+B,10,Social_Media_Use,int64,0,8,8,0.0,7.0,1
+B,11,Screen_Time,int64,0,11,11,1.0,11.0,2
+B,12,Family_Income_Level,str,0,3,3,,,6
+B,13,Peer_Pressure,int64,0,9,9,1.0,9.0,1
+B,14,Family_Support,int64,0,9,9,1.0,9.0,1
+B,15,Anxiety_Level,int64,0,9,9,1.0,9.0,1
+B,16,University_Type,str,0,3,3,,,19
+B,17,Stress_Score,int64,0,42,42,-9.0,33.0,2
+B,18,Stress_Level,str,0,3,3,,,6
+C,1,Q Number,int64,0,300,300,1.0,300.0,3
+C,2,Age,int64,0,11,11,18.0,35.0,2
+C,3,Gender,str,0,2,2,,,6
+C,4,Type_of_residence,str,0,3,3,,,11
+C,5,Current_CGPA,float64,0,94,94,2.7,4.0,4
+C,6,Financial_stress_level,int64,0,5,5,1.0,5.0,1
+C,7,Discipline_Program,str,0,7,7,,,8
+C,8,Current_Study_Year,int64,0,4,4,1.0,4.0,1
+C,9,Current_stress_level,int64,0,5,5,1.0,5.0,1
+C,10,Depression_level,int64,0,5,5,1.0,5.0,1
+C,11,Anxiety_level,int64,0,5,5,1.0,5.0,1
+C,12,Overwhelmed_by_academic_workload,str,0,5,5,,,9
+C,13,Used_counseling_services,str,0,3,3,,,12
+C,14,Family_history_of_health_issues,str,0,2,2,,,3
+C,15,Strength_of_social_support,str,0,3,3,,,8
+C,16,Focus_on_academic_tasks,str,0,5,5,,,9
+C,17,Average_sleep_duration_per_night,str,0,4,4,,,7
+C,18,Bedtime_on_regular_nights,str,0,4,4,,,12
+C,19,Sleep_quality,str,0,3,3,,,7
+C,20,Difficulty_falling_asleep,str,0,5,5,,,13
+C,21,Use_of_electronic_devices_before_bed,str,0,2,2,,,3
+C,22,Night_time_caffeine_consumption,str,0,2,2,,,3
+C,23,Daytime_sleepiness_during_classes,str,0,4,4,,,6
+C,24,Hours_spent_daily_on_academic_activities,str,0,5,5,,,7
+C,25,Physical_activity_per_week,str,0,3,3,,,8
+C,26,Diet_quality,str,0,3,3,,,7
+C,27,Smoking_or_substance_use,str,0,3,3,,,12
+C,28,Chronic_illness,str,0,2,2,,,3
+C,29,Awareness_of_recommended_sleep,str,0,2,2,,,3
+C,30,Skipped_class_due_to_poor_sleep_or_stress,str,0,2,2,,,3
+C,31,Impact_of_stress_on_academic_performance,str,0,5,5,,,17
+D,1,What is your current age?,str,0,4,4,,,5
+D,2,How do you identify your gender?,str,0,2,2,,,6
+D,3,What is your current degree level?,str,0,2,2,,,13
+D,4,What is your current Program/Department/Major?,str,0,10,6,,,28
+D,5,Which year of study are you currently in?  ,int64,0,4,4,1.0,4.0,1
+D,6,What is your current CGPA range? ,str,0,5,5,,,10
+D,7,What is your/your family's average monthly income (BDT)?,str,0,5,5,,,13
+D,8,"On average, how many hours do you study per day outside class?",str,0,5,5,,,3
+D,9,"On average, online screen time (in hours) for entertainment purpose?",str,0,5,5,,,3
+D,10,"On average, how many hours of sleep do you get everyday?",str,0,5,5,,,3
+D,11,Do you currently have a part-time job or regular work responsibility (in hours)?,str,0,3,3,,,4
+D,12,Big Five Personality Traits: Items 1–10  [I am the life of the party.],str,0,5,5,,,17
+D,13,Big Five Personality Traits: Items 1–10  [I feel little concern for others.],str,0,5,5,,,17
+D,14,Big Five Personality Traits: Items 1–10  [I am always prepared.],str,0,5,5,,,17
+D,15,Big Five Personality Traits: Items 1–10  [I get stressed out easily.],str,0,5,5,,,17
+D,16,Big Five Personality Traits: Items 1–10  [I have a rich vocabulary.],str,0,5,5,,,17
+D,17,Big Five Personality Traits: Items 1–10  [I don’t talk a lot.],str,0,5,5,,,17
+D,18,Big Five Personality Traits: Items 1–10  [I am interested in people.],str,0,5,5,,,17
+D,19,Big Five Personality Traits: Items 1–10  [I leave my belongings around.],str,0,5,5,,,17
+D,20,Big Five Personality Traits: Items 1–10  [I am relaxed most of the time.],str,0,5,5,,,17
+D,21,Big Five Personality Traits: Items 1–10  [I have difficulty understanding abstract ideas.],str,0,5,5,,,17
+D,22,Big Five Personality Traits: Items 11-20 [I feel comfortable around people.],str,0,5,5,,,17
+D,23,Big Five Personality Traits: Items 11-20 [I insult people.],str,0,5,5,,,17
+D,24,Big Five Personality Traits: Items 11-20 [I pay attention to details.)],str,0,5,5,,,17
+D,25,Big Five Personality Traits: Items 11-20 [I worry about things.],str,0,5,5,,,17
+D,26,Big Five Personality Traits: Items 11-20 [I have a vivid imagination. ],str,0,5,5,,,17
+D,27,Big Five Personality Traits: Items 11-20 [I keep in the background. ],str,0,5,5,,,17
+D,28,Big Five Personality Traits: Items 11-20 [I sympathize with others’ feelings. ],str,0,5,5,,,17
+D,29,Big Five Personality Traits: Items 11-20 [I make a mess of things.],str,0,5,5,,,17
+D,30,Big Five Personality Traits: Items 11-20 [I seldom feel blue.],str,0,5,5,,,17
+D,31,Big Five Personality Traits: Items 11-20 [I am not interested in abstract ideas.],str,0,5,5,,,17
+D,32,Big Five Personality Traits: Items 21-30 [I start conversations.],str,0,5,5,,,17
+D,33,Big Five Personality Traits: Items 21-30 [I am not interested in other people’s problems.],str,0,5,5,,,17
+D,34,Big Five Personality Traits: Items 21-30 [I get chores done right away.],str,0,5,5,,,17
+D,35,Big Five Personality Traits: Items 21-30 [I am easily disturbed.],str,0,5,5,,,17
+D,36,Big Five Personality Traits: Items 21-30 [I have excellent ideas.],str,0,5,5,,,17
+D,37,Big Five Personality Traits: Items 21-30 [I have little to say.],str,0,5,5,,,17
+D,38,Big Five Personality Traits: Items 21-30 [I have a soft heart.],str,0,5,5,,,17
+D,39,Big Five Personality Traits: Items 21-30 [I often forget to put things back in their proper place.],str,0,5,5,,,17
+D,40,Big Five Personality Traits: Items 21-30 [I get upset easily.],str,0,5,5,,,17
+D,41,Big Five Personality Traits: Items 21-30 [I do not have a good imagination.],str,0,5,5,,,17
+D,42,Big Five Personality Traits: Items 31-40 [I talk to a lot of different people at parties. ],str,0,5,5,,,17
+D,43,Big Five Personality Traits: Items 31-40 [I am not really interested in others.],str,0,5,5,,,17
+D,44,Big Five Personality Traits: Items 31-40 [I like order.],str,0,5,5,,,17
+D,45,Big Five Personality Traits: Items 31-40 [I change my mood a lot.],str,0,5,5,,,17
+D,46,Big Five Personality Traits: Items 31-40 [I am quick to understand things.],str,0,5,5,,,17
+D,47,Big Five Personality Traits: Items 31-40 [I don’t like to draw attention to myself.],str,0,5,5,,,17
+D,48,Big Five Personality Traits: Items 31-40 [I take time out for others.],str,0,5,5,,,17
+D,49,Big Five Personality Traits: Items 31-40 [I shirk my duties.],str,0,5,5,,,17
+D,50,Big Five Personality Traits: Items 31-40 [I have frequent mood swings.],str,0,5,5,,,17
+D,51,Big Five Personality Traits: Items 31-40 [I use difficult words.],str,0,5,5,,,17
+D,52,Big Five Personality Traits: Items 41-50 [I don’t mind being the center of attention.],str,0,5,5,,,17
+D,53,Big Five Personality Traits: Items 41-50 [I feel others’ emotions.],str,0,5,5,,,17
+D,54,Big Five Personality Traits: Items 41-50 [I follow a schedule.],str,0,5,5,,,17
+D,55,Big Five Personality Traits: Items 41-50 [I get irritated easily.],str,0,5,5,,,17
+D,56,Big Five Personality Traits: Items 41-50 [I spend time reflecting on things.],str,0,5,5,,,17
+D,57,Big Five Personality Traits: Items 41-50 [I am quiet around strangers.],str,0,5,5,,,17
+D,58,Big Five Personality Traits: Items 41-50 [I make people feel at ease.],str,0,5,5,,,17
+D,59,Big Five Personality Traits: Items 41-50 [I am exacting in my work.],str,0,5,5,,,17
+D,60,Big Five Personality Traits: Items 41-50 [I often feel blue.],str,0,5,5,,,17
+D,61,Big Five Personality Traits: Items 41-50 [I am full of ideas.],str,0,5,5,,,17
+D,62,Academic Stress Items 1-9  [I am confident that I will be a successful student.],str,0,5,5,,,17
+D,63,Academic Stress Items 1-9  [I am confident that I will be successful in my future career.],str,0,5,5,,,17
+D,64,Academic Stress Items 1-9  [I can make academic decisions easily.],str,0,5,5,,,17
+D,65,Academic Stress Items 1-9  [The time allocated to classes and academic work is enough.],str,0,5,5,,,17
+D,66,Academic Stress Items 1-9  [I have enough time to relax after academic work.],str,0,5,5,,,17
+D,67,Academic Stress Items 1-9  [My teachers are critical of my academic performance.],str,0,5,5,,,17
+D,68,Academic Stress Items 1-9  [I fear failing courses this year.],str,0,5,5,,,17
+D,69,Academic Stress Items 1-9  [I think that my worry about examinations is a weakness of character.],str,0,5,5,,,17
+D,70,Academic Stress Items 1-9  [Teachers have unrealistic expectations of me.],str,0,5,5,,,17
+D,71,Academic Stress Items 10-18 [The size of the curriculum/workload is excessive.],str,0,5,5,,,17
+D,72,Academic Stress Items 10-18 [I believe that the amount of work assignment is too much.],str,0,5,5,,,17
+D,73,Academic Stress Items 10-18 [I am unable to catch up if I get behind in my academic work.],str,0,5,5,,,17
+D,74,Academic Stress Items 10-18 [The unrealistic expectations of my parents stress me out.],str,0,5,5,,,17
+D,75,Academic Stress Items 10-18 [Competition with my peers for grades is quite intense.],str,0,5,5,,,17
+D,76,Academic Stress Items 10-18 [The examination questions are usually difficult.],str,0,5,5,,,17
+D,77,Academic Stress Items 10-18 [Examination time is short to complete the answers.],str,0,5,5,,,17
+D,78,Academic Stress Items 10-18 [Examination times are very stressful to me.],str,0,5,5,,,17
+D,79,"Academic Stress Items 10-18 [Even if I pass my exams, I am worried about getting a job.]",str,0,5,5,,,17
+D,80,"Tuckman Procrastination Scale: Items 1–8   [I needlessly delay finishing jobs, even when they’re important.]",str,0,4,4,,,22
+D,81,Tuckman Procrastination Scale: Items 1–8   [I postpone starting in on things I don’t like to do.],str,0,4,4,,,22
+D,82,"Tuckman Procrastination Scale: Items 1–8   [When I have a deadline, I wait until the last minute.]",str,0,4,4,,,22
+D,83,Tuckman Procrastination Scale: Items 1–8   [I delay making tough decisions.],str,0,4,4,,,22
+D,84,Tuckman Procrastination Scale: Items 1–8   [I keep putting off improving my work habits.],str,0,4,4,,,22
+D,85,Tuckman Procrastination Scale: Items 1–8   [I manage to find an excuse for not doing something.],str,0,4,4,,,22
+D,86,"Tuckman Procrastination Scale: Items 1–8   [I put the necessary time into even boring tasks, like studying.]",str,0,4,4,,,22
+D,87,Tuckman Procrastination Scale: Items 1–8   [I am an incurable time waster.],str,0,4,4,,,22
+D,88,Tuckman Procrastination Scale: Items 8–16   [I’m a time waster now but I can’t seem to do anything about it.],str,0,4,4,,,22
+D,89,"Tuckman Procrastination Scale: Items 8–16   [When something’s too tough to tackle, I believe in postponing it.]",str,0,4,4,,,22
+D,90,Tuckman Procrastination Scale: Items 8–16   [I promise myself I’ll do something and then drag my feet.],str,0,4,4,,,22
+D,91,"Tuckman Procrastination Scale: Items 8–16   [Whenever I make a plan of action, I follow it.]",str,0,4,4,,,22
+D,92,"Tuckman Procrastination Scale: Items 8–16   [Even though I hate myself if I don’t get started, it doesn’t get me going.]",str,0,4,4,,,22
+D,93,Tuckman Procrastination Scale: Items 8–16   [I always finish important jobs with time to spare.],str,0,4,4,,,22
+D,94,Tuckman Procrastination Scale: Items 8–16   [I get stuck in neutral even though I know how important it is to get started.],str,0,4,4,,,22
+D,95,Tuckman Procrastination Scale: Items 8–16   [Putting something off until tomorrow is not the way I do it.],str,0,4,4,,,22
+E,1,Gender ,str,0,2,2,,,6
+E,2,Age,int64,0,22,22,17.0,51.0,2
+E,3,Marital Status,str,0,2,2,,,7
+E,4,Stage of study,str,0,6,6,,,14
+E,5,1) I feel nervous before or during exams,str,0,5,5,,,9
+E,6,2) I find it difficult to fall asleep because of thinking about studying or exams.,str,0,5,5,,,9
+E,7,3) I have trouble concentrating during lectures.,str,0,5,5,,,9
+E,8,4) My mind gets distracted quickly when I start studying.,str,0,5,5,,,9
+E,9,5) I feel overly nervous or irritable due to the pressure of studying.,str,0,5,5,,,9
+E,10,6) My mood changes significantly during the exam period.,str,0,5,5,,,9
+E,11,7) I find the curriculum too difficult for me to grasp,str,0,5,5,,,9
+E,12,8) I feel helpless when materials accumulate or university projects,str,0,5,5,,,9
+E,13,9) Tuition fees or living costs are a psychological burden on me.,str,0,5,5,,,9
+E,14,10) Financial pressures affect my concentration and academic level.,str,0,5,5,,,9
+E,15,11) I feel isolated or lonely within the university.,str,0,5,5,,,9
+E,16,12) I find it difficult to make friends or have positive relationships with colleagues.,str,0,5,5,,,9
+E,17,13) I feel that my relationship with some professors is causing me psychological pressure.,str,0,5,5,,,9
+E,18,14) I feel sad or lose motivation to continue studying.,str,0,5,5,,,9
+E,19,15) Suffer from insomnia or difficulty sleeping due to constant thinking about university.,str,0,5,5,,,9
+F,1,anxiety_level,int64,0,22,22,0.0,21.0,2
+F,2,self_esteem,int64,0,31,31,0.0,30.0,2
+F,3,mental_health_history,int64,0,2,2,0.0,1.0,1
+F,4,depression,int64,0,28,28,0.0,27.0,2
+F,5,headache,int64,0,6,6,0.0,5.0,1
+F,6,blood_pressure,int64,0,3,3,1.0,3.0,1
+F,7,sleep_quality,int64,0,6,6,0.0,5.0,1
+F,8,breathing_problem,int64,0,6,6,0.0,5.0,1
+F,9,noise_level,int64,0,6,6,0.0,5.0,1
+F,10,living_conditions,int64,0,6,6,0.0,5.0,1
+F,11,safety,int64,0,6,6,0.0,5.0,1
+F,12,basic_needs,int64,0,6,6,0.0,5.0,1
+F,13,academic_performance,int64,0,6,6,0.0,5.0,1
+F,14,study_load,int64,0,6,6,0.0,5.0,1
+F,15,teacher_student_relationship,int64,0,6,6,0.0,5.0,1
+F,16,future_career_concerns,int64,0,6,6,0.0,5.0,1
+F,17,social_support,int64,0,4,4,0.0,3.0,1
+F,18,peer_pressure,int64,0,6,6,0.0,5.0,1
+F,19,extracurricular_activities,int64,0,6,6,0.0,5.0,1
+F,20,bullying,int64,0,6,6,0.0,5.0,1
+F,21,stress_level,int64,0,3,3,0.0,2.0,1

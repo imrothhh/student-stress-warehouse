@@ -1,0 +1,214 @@
+﻿field,release,degree_basis,meaning,response,count,valid,pct,panel
+A03,A_v2,individual,peer_pressure,1,7,100,7.0,100
+A03,A_v2,individual,peer_pressure,2,18,100,18.0,100
+A03,A_v2,individual,peer_pressure,3,43,100,43.0,100
+A03,A_v2,individual,peer_pressure,4,20,100,20.0,100
+A03,A_v2,individual,peer_pressure,5,12,100,12.0,100
+A04,A_v2,individual,home_academic_pressure,1,14,100,14.0,100
+A04,A_v2,individual,home_academic_pressure,2,20,100,20.0,100
+A04,A_v2,individual,home_academic_pressure,3,32,100,32.0,100
+A04,A_v2,individual,home_academic_pressure,4,15,100,15.0,100
+A04,A_v2,individual,home_academic_pressure,5,19,100,19.0,100
+A05,A_v2,individual,study_environment,Noisy,18,99,18.1818,100
+A05,A_v2,individual,study_environment,Peaceful,49,99,49.4949,100
+A05,A_v2,individual,study_environment,disrupted,32,99,32.3232,100
+A06,A_v2,individual,coping_choice,Analyze the situation and handle it with intellect,65,100,65.0,100
+A06,A_v2,individual,coping_choice,Emotional breakdown (crying a lot),20,100,20.0,100
+A06,A_v2,individual,coping_choice,"Social support (friends, family)",15,100,15.0,100
+A08,A_v2,individual,academic_competition,3,25,100,25.0,100
+A08,A_v2,individual,academic_competition,4,43,100,43.0,100
+A08,A_v2,individual,academic_competition,5,15,100,15.0,100
+A08,A_v2,individual,academic_competition,1–2,17,100,17.0,100
+A09,A_v2,individual,academic_stress,3,26,100,26.0,100
+A09,A_v2,individual,academic_stress,4,39,100,39.0,100
+A09,A_v2,individual,academic_stress,5,23,100,23.0,100
+A09,A_v2,individual,academic_stress,1–2,12,100,12.0,100
+B03,B_v1,publisher,study_hours_day,0,307,3000,10.2333,3000
+B03,B_v1,publisher,study_hours_day,1,271,3000,9.0333,3000
+B03,B_v1,publisher,study_hours_day,2,312,3000,10.4,3000
+B03,B_v1,publisher,study_hours_day,3,310,3000,10.3333,3000
+B03,B_v1,publisher,study_hours_day,4,319,3000,10.6333,3000
+B03,B_v1,publisher,study_hours_day,5,293,3000,9.7667,3000
+B03,B_v1,publisher,study_hours_day,6,317,3000,10.5667,3000
+B03,B_v1,publisher,study_hours_day,7,274,3000,9.1333,3000
+B03,B_v1,publisher,study_hours_day,8,293,3000,9.7667,3000
+B03,B_v1,publisher,study_hours_day,9,304,3000,10.1333,3000
+B07,B_v1,publisher,assignment_load,1,349,3000,11.6333,3000
+B07,B_v1,publisher,assignment_load,2,338,3000,11.2667,3000
+B07,B_v1,publisher,assignment_load,3,299,3000,9.9667,3000
+B07,B_v1,publisher,assignment_load,4,346,3000,11.5333,3000
+B07,B_v1,publisher,assignment_load,5,340,3000,11.3333,3000
+B07,B_v1,publisher,assignment_load,6,318,3000,10.6,3000
+B07,B_v1,publisher,assignment_load,7,328,3000,10.9333,3000
+B07,B_v1,publisher,assignment_load,8,360,3000,12.0,3000
+B07,B_v1,publisher,assignment_load,9,322,3000,10.7333,3000
+B08,B_v1,publisher,sleep_hours_day,4,456,3000,15.2,3000
+B08,B_v1,publisher,sleep_hours_day,5,540,3000,18.0,3000
+B08,B_v1,publisher,sleep_hours_day,6,492,3000,16.4,3000
+B08,B_v1,publisher,sleep_hours_day,7,505,3000,16.8333,3000
+B08,B_v1,publisher,sleep_hours_day,8,517,3000,17.2333,3000
+B08,B_v1,publisher,sleep_hours_day,9,490,3000,16.3333,3000
+B13,B_v1,publisher,peer_pressure,1,332,3000,11.0667,3000
+B13,B_v1,publisher,peer_pressure,2,345,3000,11.5,3000
+B13,B_v1,publisher,peer_pressure,3,316,3000,10.5333,3000
+B13,B_v1,publisher,peer_pressure,4,339,3000,11.3,3000
+B13,B_v1,publisher,peer_pressure,5,337,3000,11.2333,3000
+B13,B_v1,publisher,peer_pressure,6,343,3000,11.4333,3000
+B13,B_v1,publisher,peer_pressure,7,331,3000,11.0333,3000
+B13,B_v1,publisher,peer_pressure,8,347,3000,11.5667,3000
+B13,B_v1,publisher,peer_pressure,9,310,3000,10.3333,3000
+B14,B_v1,publisher,family_support,1,312,3000,10.4,3000
+B14,B_v1,publisher,family_support,2,335,3000,11.1667,3000
+B14,B_v1,publisher,family_support,3,361,3000,12.0333,3000
+B14,B_v1,publisher,family_support,4,312,3000,10.4,3000
+B14,B_v1,publisher,family_support,5,316,3000,10.5333,3000
+B14,B_v1,publisher,family_support,6,354,3000,11.8,3000
+B14,B_v1,publisher,family_support,7,343,3000,11.4333,3000
+B14,B_v1,publisher,family_support,8,340,3000,11.3333,3000
+B14,B_v1,publisher,family_support,9,327,3000,10.9,3000
+C07,C_v1,publisher,program,BBA,29,300,9.6667,300
+C07,C_v1,publisher,program,CIVIL,32,300,10.6667,300
+C07,C_v1,publisher,program,CSE,48,300,16.0,300
+C07,C_v1,publisher,program,EEE,44,300,14.6667,300
+C07,C_v1,publisher,program,LLB,64,300,21.3333,300
+C07,C_v1,publisher,program,NFE,51,300,17.0,300
+C07,C_v1,publisher,program,Pharmacy,32,300,10.6667,300
+C08,C_v1,publisher,study_year,1,20,300,6.6667,300
+C08,C_v1,publisher,study_year,2,85,300,28.3333,300
+C08,C_v1,publisher,study_year,3,104,300,34.6667,300
+C08,C_v1,publisher,study_year,4,91,300,30.3333,300
+C09,C_v1,publisher,current_stress,1,105,300,35.0,300
+C09,C_v1,publisher,current_stress,2,46,300,15.3333,300
+C09,C_v1,publisher,current_stress,3,70,300,23.3333,300
+C09,C_v1,publisher,current_stress,4,38,300,12.6667,300
+C09,C_v1,publisher,current_stress,5,41,300,13.6667,300
+C12,C_v1,publisher,workload_overwhelm,Always,55,300,18.3333,300
+C12,C_v1,publisher,workload_overwhelm,Never,58,300,19.3333,300
+C12,C_v1,publisher,workload_overwhelm,Often,60,300,20.0,300
+C12,C_v1,publisher,workload_overwhelm,Rarely,67,300,22.3333,300
+C12,C_v1,publisher,workload_overwhelm,Sometimes,60,300,20.0,300
+C15,C_v1,publisher,social_support,High,90,300,30.0,300
+C15,C_v1,publisher,social_support,Low,69,300,23.0,300
+C15,C_v1,publisher,social_support,Moderate,141,300,47.0,300
+C17,C_v1,publisher,sleep_hours_night_band,5-6 hrs,159,300,53.0,300
+C17,C_v1,publisher,sleep_hours_night_band,7-8 hrs,88,300,29.3333,300
+C17,C_v1,publisher,sleep_hours_night_band,<5 hrs,40,300,13.3333,300
+C17,C_v1,publisher,sleep_hours_night_band,>8 hrs,13,300,4.3333,300
+C19,C_v1,publisher,sleep_quality,Average,115,300,38.3333,300
+C19,C_v1,publisher,sleep_quality,Good,159,300,53.0,300
+C19,C_v1,publisher,sleep_quality,Poor,26,300,8.6667,300
+C24,C_v1,publisher,academic_hours_day_band,1-2 hrs,74,300,24.6667,300
+C24,C_v1,publisher,academic_hours_day_band,2-3 hrs,57,300,19.0,300
+C24,C_v1,publisher,academic_hours_day_band,3-4 hrs,43,300,14.3333,300
+C24,C_v1,publisher,academic_hours_day_band,<1 hrs,66,300,22.0,300
+C24,C_v1,publisher,academic_hours_day_band,>4 hrs,60,300,20.0,300
+D04,D_v2,individual,department,Business & Commerce,18,847,2.1251,847
+D04,D_v2,individual,department,Computer Science & IT,730,847,86.1865,847
+D04,D_v2,individual,department,Engineering & Technology,40,847,4.7226,847
+D04,D_v2,individual,department,Medical & Health Sciences,11,847,1.2987,847
+D04,D_v2,individual,department,Natural Sciences,21,847,2.4793,847
+D04,D_v2,individual,department,Social Sciences & Humanities,27,847,3.1877,847
+D05,D_v2,individual,year,1,221,847,26.0921,847
+D05,D_v2,individual,year,2,218,847,25.7379,847
+D05,D_v2,individual,year,3,181,847,21.3695,847
+D05,D_v2,individual,year,4,227,847,26.8005,847
+D08,D_v2,individual,study_hours,1–2,281,847,33.1759,847
+D08,D_v2,individual,study_hours,3–4,324,847,38.2527,847
+D08,D_v2,individual,study_hours,5–6,84,847,9.9174,847
+D08,D_v2,individual,study_hours,<1,124,847,14.6399,847
+D08,D_v2,individual,study_hours,>6,34,847,4.0142,847
+D10,D_v2,individual,sleep_hours,5–6,252,847,29.7521,847
+D10,D_v2,individual,sleep_hours,6–7,289,847,34.1204,847
+D10,D_v2,individual,sleep_hours,7–8,200,847,23.6128,847
+D10,D_v2,individual,sleep_hours,<5,60,847,7.0838,847
+D10,D_v2,individual,sleep_hours,>8,46,847,5.4309,847
+D62,D_v2,individual,student_confidence,Agree,252,847,29.7521,847
+D62,D_v2,individual,student_confidence,Disagree,46,847,5.4309,847
+D62,D_v2,individual,student_confidence,Neutral,156,847,18.4179,847
+D62,D_v2,individual,student_confidence,Strongly agree,355,847,41.9126,847
+D62,D_v2,individual,student_confidence,Strongly disagree,38,847,4.4864,847
+D63,D_v2,individual,career_confidence,Agree,240,847,28.3353,847
+D63,D_v2,individual,career_confidence,Disagree,38,847,4.4864,847
+D63,D_v2,individual,career_confidence,Neutral,143,847,16.8831,847
+D63,D_v2,individual,career_confidence,Strongly agree,399,847,47.1074,847
+D63,D_v2,individual,career_confidence,Strongly disagree,27,847,3.1877,847
+D64,D_v2,individual,decision_ease,Agree,261,847,30.8146,847
+D64,D_v2,individual,decision_ease,Disagree,73,847,8.6187,847
+D64,D_v2,individual,decision_ease,Neutral,248,847,29.2798,847
+D64,D_v2,individual,decision_ease,Strongly agree,220,847,25.974,847
+D64,D_v2,individual,decision_ease,Strongly disagree,45,847,5.3129,847
+D65,D_v2,individual,time_sufficiency,Agree,234,847,27.6269,847
+D65,D_v2,individual,time_sufficiency,Disagree,121,847,14.2857,847
+D65,D_v2,individual,time_sufficiency,Neutral,201,847,23.7308,847
+D65,D_v2,individual,time_sufficiency,Strongly agree,221,847,26.0921,847
+D65,D_v2,individual,time_sufficiency,Strongly disagree,70,847,8.2645,847
+D66,D_v2,individual,relaxation_time,Agree,207,847,24.4392,847
+D66,D_v2,individual,relaxation_time,Disagree,156,847,18.4179,847
+D66,D_v2,individual,relaxation_time,Neutral,198,847,23.3766,847
+D66,D_v2,individual,relaxation_time,Strongly agree,149,847,17.5915,847
+D66,D_v2,individual,relaxation_time,Strongly disagree,137,847,16.1747,847
+D67,D_v2,individual,teacher_criticism,Agree,129,847,15.2302,847
+D67,D_v2,individual,teacher_criticism,Disagree,140,847,16.5289,847
+D67,D_v2,individual,teacher_criticism,Neutral,323,847,38.1346,847
+D67,D_v2,individual,teacher_criticism,Strongly agree,80,847,9.4451,847
+D67,D_v2,individual,teacher_criticism,Strongly disagree,175,847,20.6612,847
+D68,D_v2,individual,failure_fear,Agree,114,847,13.4593,847
+D68,D_v2,individual,failure_fear,Disagree,141,847,16.647,847
+D68,D_v2,individual,failure_fear,Neutral,131,847,15.4664,847
+D68,D_v2,individual,failure_fear,Strongly agree,117,847,13.8135,847
+D68,D_v2,individual,failure_fear,Strongly disagree,344,847,40.6139,847
+D69,D_v2,individual,exam_worry,Agree,196,847,23.1405,847
+D69,D_v2,individual,exam_worry,Disagree,111,847,13.1051,847
+D69,D_v2,individual,exam_worry,Neutral,191,847,22.5502,847
+D69,D_v2,individual,exam_worry,Strongly agree,202,847,23.8489,847
+D69,D_v2,individual,exam_worry,Strongly disagree,147,847,17.3554,847
+D70,D_v2,individual,teacher_expectations,Agree,71,847,8.3825,847
+D70,D_v2,individual,teacher_expectations,Disagree,168,847,19.8347,847
+D70,D_v2,individual,teacher_expectations,Neutral,296,847,34.9469,847
+D70,D_v2,individual,teacher_expectations,Strongly agree,65,847,7.6741,847
+D70,D_v2,individual,teacher_expectations,Strongly disagree,247,847,29.1617,847
+D71,D_v2,individual,curriculum_load,Agree,246,847,29.0437,847
+D71,D_v2,individual,curriculum_load,Disagree,122,847,14.4038,847
+D71,D_v2,individual,curriculum_load,Neutral,218,847,25.7379,847
+D71,D_v2,individual,curriculum_load,Strongly agree,208,847,24.5573,847
+D71,D_v2,individual,curriculum_load,Strongly disagree,53,847,6.2574,847
+D72,D_v2,individual,assignment_load,Agree,228,847,26.9185,847
+D72,D_v2,individual,assignment_load,Disagree,141,847,16.647,847
+D72,D_v2,individual,assignment_load,Neutral,264,847,31.1688,847
+D72,D_v2,individual,assignment_load,Strongly agree,150,847,17.7096,847
+D72,D_v2,individual,assignment_load,Strongly disagree,64,847,7.5561,847
+D73,D_v2,individual,falling_behind,Agree,215,847,25.3837,847
+D73,D_v2,individual,falling_behind,Disagree,177,847,20.8973,847
+D73,D_v2,individual,falling_behind,Neutral,177,847,20.8973,847
+D73,D_v2,individual,falling_behind,Strongly agree,151,847,17.8276,847
+D73,D_v2,individual,falling_behind,Strongly disagree,127,847,14.9941,847
+D74,D_v2,individual,parental_expectations,Agree,162,847,19.1263,847
+D74,D_v2,individual,parental_expectations,Disagree,146,847,17.2373,847
+D74,D_v2,individual,parental_expectations,Neutral,185,847,21.8418,847
+D74,D_v2,individual,parental_expectations,Strongly agree,147,847,17.3554,847
+D74,D_v2,individual,parental_expectations,Strongly disagree,207,847,24.4392,847
+D75,D_v2,individual,grade_competition,Agree,213,847,25.1476,847
+D75,D_v2,individual,grade_competition,Disagree,115,847,13.5773,847
+D75,D_v2,individual,grade_competition,Neutral,219,847,25.856,847
+D75,D_v2,individual,grade_competition,Strongly agree,174,847,20.5431,847
+D75,D_v2,individual,grade_competition,Strongly disagree,126,847,14.876,847
+D76,D_v2,individual,exam_difficulty,Agree,244,847,28.8076,847
+D76,D_v2,individual,exam_difficulty,Disagree,119,847,14.0496,847
+D76,D_v2,individual,exam_difficulty,Neutral,310,847,36.5998,847
+D76,D_v2,individual,exam_difficulty,Strongly agree,106,847,12.5148,847
+D76,D_v2,individual,exam_difficulty,Strongly disagree,68,847,8.0283,847
+D77,D_v2,individual,exam_time_short,Agree,202,847,23.8489,847
+D77,D_v2,individual,exam_time_short,Disagree,156,847,18.4179,847
+D77,D_v2,individual,exam_time_short,Neutral,248,847,29.2798,847
+D77,D_v2,individual,exam_time_short,Strongly agree,123,847,14.5218,847
+D77,D_v2,individual,exam_time_short,Strongly disagree,118,847,13.9315,847
+D78,D_v2,individual,exam_stress,Agree,245,847,28.9256,847
+D78,D_v2,individual,exam_stress,Disagree,101,847,11.9244,847
+D78,D_v2,individual,exam_stress,Neutral,185,847,21.8418,847
+D78,D_v2,individual,exam_stress,Strongly agree,237,847,27.9811,847
+D78,D_v2,individual,exam_stress,Strongly disagree,79,847,9.327,847
+D79,D_v2,individual,job_worry,Agree,202,847,23.8489,847
+D79,D_v2,individual,job_worry,Disagree,65,847,7.6741,847
+D79,D_v2,individual,job_worry,Neutral,147,847,17.3554,847
+D79,D_v2,individual,job_worry,Strongly agree,351,847,41.4404,847
+D79,D_v2,individual,job_worry,Strongly disagree,82,847,9.6812,847

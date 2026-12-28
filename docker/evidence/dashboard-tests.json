@@ -1,0 +1,107 @@
+{
+  "tested_pages": [
+    {
+      "survey": "A",
+      "page": "Overview",
+      "pass": true
+    },
+    {
+      "survey": "A",
+      "page": "Academic & social",
+      "pass": true
+    },
+    {
+      "survey": "A",
+      "page": "Environment & lifestyle",
+      "pass": true
+    },
+    {
+      "survey": "A",
+      "page": "Data & pipeline",
+      "pass": true
+    },
+    {
+      "survey": "A",
+      "page": "Sources & limits",
+      "pass": true
+    },
+    {
+      "survey": "B",
+      "page": "Overview",
+      "pass": true
+    },
+    {
+      "survey": "B",
+      "page": "Academic & social",
+      "pass": true
+    },
+    {
+      "survey": "B",
+      "page": "Environment & lifestyle",
+      "pass": true
+    },
+    {
+      "survey": "B",
+      "page": "Data & pipeline",
+      "pass": true
+    },
+    {
+      "survey": "B",
+      "page": "Sources & limits",
+      "pass": true
+    },
+    {
+      "survey": "C",
+      "page": "Overview",
+      "pass": true
+    },
+    {
+      "survey": "C",
+      "page": "Academic & social",
+      "pass": true
+    },
+    {
+      "survey": "C",
+      "page": "Environment & lifestyle",
+      "pass": true
+    },
+    {
+      "survey": "C",
+      "page": "Data & pipeline",
+      "pass": true
+    },
+    {
+      "survey": "C",
+      "page": "Sources & limits",
+      "pass": true
+    },
+    {
+      "survey": "D",
+      "page": "Overview",
+      "pass": true
+    },
+    {
+      "survey": "D",
+      "page": "Academic & social",
+      "pass": true
+    },
+    {
+      "survey": "D",
+      "page": "Environment & lifestyle",
+      "pass": true
+    },
+    {
+      "survey": "D",
+      "page": "Data & pipeline",
+      "pass": true
+    },
+    {
+      "survey": "D",
+      "page": "Sources & limits",
+      "pass": true
+    }
+  ],
+  "academic_filters": true,
+  "empty_groups": true,
+  "stale_snapshot_rejected": true
+}

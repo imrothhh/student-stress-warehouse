@@ -1,0 +1,22 @@
+test,count,result
+Phase 1 files matched,48,pass
+Original release statistic and valid pairs A03,100,pass
+Original release statistic and valid pairs A04,100,pass
+Original release statistic and valid pairs A05,99,pass
+Original release statistic and valid pairs A06,100,pass
+Original release statistic and valid pairs A08,100,pass
+Original release statistic and valid pairs C07,300,pass
+Original release statistic and valid pairs C08,300,pass
+Original release statistic and valid pairs C12,300,pass
+Original release statistic and valid pairs C15,300,pass
+Original release statistic and valid pairs C17,300,pass
+Original release statistic and valid pairs C19,300,pass
+Original release statistic and valid pairs C24,300,pass
+Original release statistic and valid pairs D05,847,pass
+Safe group splits verified independently,41,pass
+Multiplicity correction,13,pass
+Independent item distributions,41,pass
+Unreversed agreement counts,18,pass
+Workbook pages,8,pass
+PDF pages and numeric benchmarks,4,pass
+Release pointer and CSV schemas,6,pass

@@ -1,0 +1,15 @@
+/raw/
+/reference/
+__pycache__/
+~$*.xlsx
+
+/.runtime/
+/.ruff_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+*.dump

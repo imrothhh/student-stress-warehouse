@@ -1,0 +1,29 @@
+﻿Topic,Source fields,Decision,Permitted use,Reason or restriction
+Undergraduate status,A02 D03,Equivalent category,Select explicit undergraduate responses separately by survey,Other stages have distinct labels and require source rules
+Study year,C08 D05,Equivalent categories,Show years 1 to 4 by survey and eligibility evidence,Degree evidence and program length differ
+Gender labels,B02 C03 D02 E01,Equivalent labels,Show source-specific counts where permitted,Identical labels alone do not establish identical survey wording
+Age,B01 C02 E02,Equivalent unit,Compare reported years with separate recruitment notes,E is on hold and exact ages should stay private
+Age bands,D01 versus B01 C02 E02,Partial,Describe source age groups,Do not estimate exact ages from D
+Academic stress,A09 C09,Incompatible outcome,Separate response distributions,Academic stress and current stress have different wording despite 1 to 5 codes
+Stress instruments,A09 B17 B18 C09 D62–D79 E05–E19 F21,Incompatible outcome,Native outcomes only,Single ratings and agreement items and symptom frequencies and derived classes have no common metric
+Grade competition,A08 D75,Partial,Compare themes using the original distributions,Intensity rating versus agreement about grade competition
+Peer pressure,A03 B13 F18,Partial,Separate A and B panels. Archive F,Different rating scales and absent anchors. F lacks cohort evidence
+Home expectations,A04 D74,Partial,Show responses by question,Pressure from home versus the stress attributed to parental expectations
+Family support,B14 versus A04 D74,Incompatible construct,Keep support separate from pressure,Support cannot be reverse coded into pressure
+Support,B14 C15 F17,Partial,Describe source-specific support,Family and general support have different scope and rating domains
+Workload,B07 C12 D71 D72 E12 F14,Partial,Compare assignments and perceived overload as themes,Load intensity differs from emotional response or agreement
+Study duration,B03 C24 D08,Partial,Show hours or duration bands as supplied,Total academic activity and outside-class study differ
+Sleep duration,B08 C17 D10,Partial,Keep hours and native bands visible,Day and night windows differ and boundary definitions overlap
+Sleep quality,C19 E06 E19 F07,Incompatible measure,Use C19 for current eligible sleep quality analysis,Insomnia related to study is a different question and F codes lack anchors
+Exercise,B09 C25,Partial,Display response labels separately,Binary exercise response cannot supply weekly intensity
+Study setting,A05 versus C04 F09,Incompatible construct,Use A05 for perceived setting,Residence location and noise rating cannot determine this choice
+Coping,A06 versus C13 C27 D80–D95,Incompatible construct,Use A06 directly,Counseling and substance use and procrastination are distinct behaviors
+Counseling and habits,A07 C27,Partial,Compare documented topics only,Daily combined habits differ from smoking or substance frequency
+Performance,C05 D06 F13,Partial,Keep CGPA and bands separate,No shared grading specification or verified F coding
+Programs,C07 D04,Partial,Present department and program frequencies by survey,Discipline abbreviations do not guarantee the same faculty
+Financial pressure,B12 C06 D07 E13,Partial,Separate income bands from stress or financial burden,Income units and frequency of burden differ
+Stress components,D62–D79 versus candidate total,Blocked association,Report items individually,Any included item is part of the total
+Score dependencies,B06 B07 B08 B11 B13 B14 B15 versus B17 B18,Blocked association,Investigate score construction only,Published example uses these inputs and does not reproduce the supplied scores reliably
+Combined absence,C30 versus C09 C19,Partial,Describe reported absences with their full wording,Joint reason cannot isolate a sleep effect from a stress effect
+Stress class,F21 versus B18,Incompatible outcome,Archive F,Code semantics and population are uncertain
+Submission order,A01 C01 versus other sources,Incompatible identifier,Keep local lineage only,No shared student identity or longitudinal tracking

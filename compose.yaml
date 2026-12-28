@@ -1,0 +1,151 @@
+name: student-stress-compose
+
+x-project: &project
+  image: student-stress-platform:local
+  build: .
+  init: true
+  shm_size: 1gb
+  working_dir: /opt/project
+  environment: &environment
+    STRESS_DSN: postgresql://stress_loader:${STRESS_DB_PASSWORD:?Run docker/setup.py}@postgres:5432/stress_oltp
+    CLICKHOUSE_BINARY: /usr/bin/clickhouse
+    STRESS_PROJECT_ROOT: /opt/project
+    STRESS_PYTHON: /opt/project-python/bin/python
+    STRESS_DASHBOARD_MARKER_DIR: /opt/project/.runtime/dashboard
+    PYTHONDONTWRITEBYTECODE: "1"
+  volumes: &pipeline-volumes
+    - ./raw:/opt/project/raw:ro
+    - warehouse:/opt/project/.runtime/phase5
+    - dashboard-state:/opt/project/.runtime/dashboard
+    - results:/opt/project/analytics/results
+    - etl-reports:/opt/project/etl/reports
+    - research-reports:/opt/project/reports/phase7
+  mem_limit: 3g
+  cpus: 2
+
+services:
+  postgres:
+    image: postgres:16.11-bookworm
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run docker/setup.py}
+      POSTGRES_DB: postgres
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    mem_limit: 768m
+    cpus: 1
+    restart: unless-stopped
+
+  bootstrap:
+    <<: *project
+    command: ["python", "docker/bootstrap.py"]
+    environment:
+      <<: *environment
+      STRESS_ADMIN_DSN: postgresql://postgres:${POSTGRES_PASSWORD}@postgres:5432/postgres
+      STRESS_DB_PASSWORD: ${STRESS_DB_PASSWORD}
+      AIRFLOW_DB_PASSWORD: ${AIRFLOW_DB_PASSWORD}
+    volumes:
+      - ./raw:/opt/project/raw:ro
+      - airflow:/opt/airflow
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  pipeline-init:
+    <<: *project
+    command: ["python", "docker/manage.py", "refresh"]
+    depends_on:
+      bootstrap:
+        condition: service_completed_successfully
+    restart: "no"
+
+  airflow:
+    <<: *project
+    # standalone keeps the laptop deployment small; metadata uses PostgreSQL.
+    command: ["/home/airflow/.local/bin/airflow", "standalone"]
+    environment:
+      <<: *environment
+      AIRFLOW_HOME: /opt/airflow
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow_meta:${AIRFLOW_DB_PASSWORD}@postgres:5432/airflow_meta
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/project/orchestration/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__PARALLELISM: "2"
+      AIRFLOW__CORE__MAX_ACTIVE_TASKS_PER_DAG: "1"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: admin:admin
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE: /opt/airflow/admin-passwords.json
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW_JWT_SECRET}
+      AIRFLOW__API__WORKERS: "1"
+      AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: "true"
+      AIRFLOW__SCHEDULER__PARSING_PROCESSES: "1"
+      STRESS_REFRESH_ANALYTICS: "1"
+    volumes:
+      - ./raw:/opt/project/raw:ro
+      - warehouse:/opt/project/.runtime/phase5
+      - dashboard-state:/opt/project/.runtime/dashboard
+      - results:/opt/project/analytics/results
+      - etl-reports:/opt/project/etl/reports
+      - research-reports:/opt/project/reports/phase7
+      - airflow:/opt/airflow
+    ports:
+      - "127.0.0.1:${AIRFLOW_PORT:-8081}:8080"
+    depends_on:
+      pipeline-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "/opt/project-python/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/api/v2/monitor/health', timeout=5)"]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 60s
+    mem_limit: 5g
+    cpus: 2
+    restart: unless-stopped
+
+  dashboard:
+    <<: *project
+    command: ["python", "-m", "streamlit", "run", "app/app.py", "--server.address", "0.0.0.0", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"]
+    # Dashboard receives aggregates and a publication marker, no raw data or DB credentials.
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      AIRFLOW_UI_URL: http://localhost:${AIRFLOW_PORT:-8081}/dags/student_stress_daily
+    volumes:
+      - dashboard-state:/opt/project/.runtime/phase5:ro
+      - results:/opt/project/analytics/results:ro
+      - etl-reports:/opt/project/etl/reports:ro
+      - research-reports:/opt/project/reports/phase7:ro
+    ports:
+      - "127.0.0.1:${DASHBOARD_PORT:-8502}:8501"
+    depends_on:
+      pipeline-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=5)"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+    mem_limit: 768m
+    cpus: 1
+    restart: unless-stopped
+
+  tools:
+    <<: *project
+    profiles: ["tools"]
+    command: ["python", "docker/manage.py", "verify"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres:
+  warehouse:
+  dashboard-state:
+  results:
+  etl-reports:
+  research-reports:
+  airflow:

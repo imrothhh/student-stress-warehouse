@@ -1,0 +1,24 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "warehouse": "edbcd9e316e34476b4730f4565bfa366",
+  "utc": "2026-12-25T04:32:15.491875+00:00",
+  "seed": 230701,
+  "permutations": 199999,
+  "bootstrap": 9999,
+  "inputs": {
+    "analysis.sql": "199089cb75810241c8dabedc7aa44313b7e50a32ff34f13143833561606360af",
+    "extract.py": "ba96ab4a19a34b418d9c8e4d052b66a8283fd536d28020349feb50ab3219f425",
+    "analysis.py": "e3ba1d95cc36ce7384406c11ad82c618cb609b8c27f8d80d3c9d1dd42812e163"
+  },
+  "outputs": {
+    "associations.csv": "1531cc3d90dd2c539676996471a057eb2809388ac52c766b7c3727dae8c58758",
+    "distributions.csv": "054d27ccd0198d4b1dd8bd02f164912ee6f6daa6668fe12402bee7c11986e480",
+    "edumind_items.csv": "80290c95f223ff355a273b57b5796b54bdc1ca8c50b1420265f45233e9f24a49",
+    "groups.csv": "373277efc8aa606ef8feae8f336c8baa4fcdbfc512740fda371faebafeff50ad",
+    "pair_checks.csv": "7e606487ed633965865e41997caa2beb587e0a7a2e91f7f9684b28444c606fc3",
+    "warehouse_checks.csv": "8d8e6619405fb4f99b83f998e7f814bf7d8fd2e71f1e26dc941fe7d16e9e02c1"
+  },
+  "validation_note": "All statistical CSV bytes matched the independently verified container computation. Native warehouse checks separately matched the live original PostgreSQL and ClickHouse snapshot, independent of check ordering. A Windows file lock prevented replacing existing native CSVs."
+}

@@ -1,0 +1,28 @@
+﻿test,count,result
+dim_release exact row comparison,6,pass
+dim_question exact row comparison,81,pass
+dim_option exact row comparison,374,pass
+fact_submission exact row comparison,4247,pass
+fact_answer exact row comparison,81416,pass
+fact_import exact row comparison,12,pass
+duplicate question,0,pass
+duplicate submission,0,pass
+duplicate batch,0,pass
+unknown submission,0,pass
+unknown option question,0,pass
+unknown release,0,pass
+missing academic rank,0,pass
+release reconciliation,0,pass
+duplicate release,0,pass
+duplicate option,0,pass
+duplicate answer,0,pass
+unknown question,0,pass
+unknown batch,0,pass
+restricted fields,0,pass
+nonresponse value,0,pass
+incorrect batch grain,0,pass
+incorrect submission width,0,pass
+incorrect denominator,0,pass
+release coverage matched,6,pass
+item denominators matched,81,pass
+native response groups matched,528,pass

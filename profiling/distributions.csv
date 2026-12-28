@@ -1,0 +1,861 @@
+﻿Source,Position,Original heading,Observed response,Count,Valid denominator
+A,2,Your Academic Stage,undergraduate,100,140
+A,2,Your Academic Stage,high school,29,140
+A,2,Your Academic Stage,post-graduate,11,140
+A,3,Peer pressure,3,57,140
+A,3,Peer pressure,4,32,140
+A,3,Peer pressure,2,24,140
+A,3,Peer pressure,5,14,140
+A,3,Peer pressure,1,13,140
+A,4,Academic pressure from your home,3,44,140
+A,4,Academic pressure from your home,5,28,140
+A,4,Academic pressure from your home,4,27,140
+A,4,Academic pressure from your home,2,24,140
+A,4,Academic pressure from your home,1,17,140
+A,5,Study Environment,Peaceful,69,139
+A,5,Study Environment,disrupted,38,139
+A,5,Study Environment,Noisy,32,139
+A,6,What coping strategy you use as a student?,Analyze the situation and handle it with intellect,87,140
+A,6,What coping strategy you use as a student?,Emotional breakdown (crying a lot),32,140
+A,6,What coping strategy you use as a student?,"Social support (friends, family)",21,140
+A,7,"Do you have any bad habits like smoking, drinking on a daily basis?",No,123,140
+A,7,"Do you have any bad habits like smoking, drinking on a daily basis?",Yes,10,140
+A,7,"Do you have any bad habits like smoking, drinking on a daily basis?",prefer not to say,7,140
+A,8,What would you rate the academic  competition in your student life,4,56,140
+A,8,What would you rate the academic  competition in your student life,3,40,140
+A,8,What would you rate the academic  competition in your student life,5,21,140
+A,8,What would you rate the academic  competition in your student life,2,17,140
+A,8,What would you rate the academic  competition in your student life,1,6,140
+A,9,Rate your academic stress index ,4,56,140
+A,9,Rate your academic stress index ,3,36,140
+A,9,Rate your academic stress index ,5,33,140
+A,9,Rate your academic stress index ,2,9,140
+A,9,Rate your academic stress index ,1,6,140
+B,1,Age,21,526,3000
+B,1,Age,24,509,3000
+B,1,Age,23,506,3000
+B,1,Age,20,491,3000
+B,1,Age,19,488,3000
+B,1,Age,22,480,3000
+B,2,Gender,Female,1538,3000
+B,2,Gender,Male,1462,3000
+B,3,Study_Hours,4,319,3000
+B,3,Study_Hours,6,317,3000
+B,3,Study_Hours,2,312,3000
+B,3,Study_Hours,3,310,3000
+B,3,Study_Hours,0,307,3000
+B,3,Study_Hours,9,304,3000
+B,3,Study_Hours,8,293,3000
+B,3,Study_Hours,5,293,3000
+B,3,Study_Hours,7,274,3000
+B,3,Study_Hours,1,271,3000
+B,5,Tuition,No,1545,3000
+B,5,Tuition,Yes,1455,3000
+B,6,Exam_Frequency,9,358,3000
+B,6,Exam_Frequency,7,357,3000
+B,6,Exam_Frequency,5,345,3000
+B,6,Exam_Frequency,1,342,3000
+B,6,Exam_Frequency,4,332,3000
+B,6,Exam_Frequency,3,327,3000
+B,6,Exam_Frequency,6,321,3000
+B,6,Exam_Frequency,2,315,3000
+B,6,Exam_Frequency,8,303,3000
+B,7,Assignment_Load,8,360,3000
+B,7,Assignment_Load,1,349,3000
+B,7,Assignment_Load,4,346,3000
+B,7,Assignment_Load,5,340,3000
+B,7,Assignment_Load,2,338,3000
+B,7,Assignment_Load,7,328,3000
+B,7,Assignment_Load,9,322,3000
+B,7,Assignment_Load,6,318,3000
+B,7,Assignment_Load,3,299,3000
+B,8,Sleep_Hours,5,540,3000
+B,8,Sleep_Hours,8,517,3000
+B,8,Sleep_Hours,7,505,3000
+B,8,Sleep_Hours,6,492,3000
+B,8,Sleep_Hours,9,490,3000
+B,8,Sleep_Hours,4,456,3000
+B,9,Physical_Exercise,No,1551,3000
+B,9,Physical_Exercise,Yes,1449,3000
+B,10,Social_Media_Use,2,395,3000
+B,10,Social_Media_Use,7,392,3000
+B,10,Social_Media_Use,3,382,3000
+B,10,Social_Media_Use,4,380,3000
+B,10,Social_Media_Use,0,376,3000
+B,10,Social_Media_Use,5,374,3000
+B,10,Social_Media_Use,1,363,3000
+B,10,Social_Media_Use,6,338,3000
+B,12,Family_Income_Level,Medium,1333,3000
+B,12,Family_Income_Level,Low,1059,3000
+B,12,Family_Income_Level,High,608,3000
+B,13,Peer_Pressure,8,347,3000
+B,13,Peer_Pressure,2,345,3000
+B,13,Peer_Pressure,6,343,3000
+B,13,Peer_Pressure,4,339,3000
+B,13,Peer_Pressure,5,337,3000
+B,13,Peer_Pressure,1,332,3000
+B,13,Peer_Pressure,7,331,3000
+B,13,Peer_Pressure,3,316,3000
+B,13,Peer_Pressure,9,310,3000
+B,14,Family_Support,3,361,3000
+B,14,Family_Support,6,354,3000
+B,14,Family_Support,7,343,3000
+B,14,Family_Support,8,340,3000
+B,14,Family_Support,2,335,3000
+B,14,Family_Support,9,327,3000
+B,14,Family_Support,5,316,3000
+B,14,Family_Support,1,312,3000
+B,14,Family_Support,4,312,3000
+B,15,Anxiety_Level,3,360,3000
+B,15,Anxiety_Level,7,352,3000
+B,15,Anxiety_Level,8,334,3000
+B,15,Anxiety_Level,6,333,3000
+B,15,Anxiety_Level,1,329,3000
+B,15,Anxiety_Level,4,327,3000
+B,15,Anxiety_Level,5,323,3000
+B,15,Anxiety_Level,9,322,3000
+B,15,Anxiety_Level,2,320,3000
+B,16,University_Type,Public University,1003,3000
+B,16,University_Type,National University,1000,3000
+B,16,University_Type,Private University,997,3000
+B,18,Stress_Level,Medium,1431,3000
+B,18,Stress_Level,Low,1243,3000
+B,18,Stress_Level,High,326,3000
+C,3,Gender,Female,155,300
+C,3,Gender,Male,145,300
+C,4,Type_of_residence,On-Campus,125,300
+C,4,Type_of_residence,Off-Campus,100,300
+C,4,Type_of_residence,With Family,75,300
+C,6,Financial_stress_level,1,93,300
+C,6,Financial_stress_level,3,57,300
+C,6,Financial_stress_level,2,52,300
+C,6,Financial_stress_level,4,51,300
+C,6,Financial_stress_level,5,47,300
+C,7,Discipline_Program,LLB,64,300
+C,7,Discipline_Program,NFE,51,300
+C,7,Discipline_Program,CSE,48,300
+C,7,Discipline_Program,EEE,44,300
+C,7,Discipline_Program,CIVIL,32,300
+C,7,Discipline_Program,Pharmacy,32,300
+C,7,Discipline_Program,BBA,29,300
+C,8,Current_Study_Year,3,104,300
+C,8,Current_Study_Year,4,91,300
+C,8,Current_Study_Year,2,85,300
+C,8,Current_Study_Year,1,20,300
+C,9,Current_stress_level,1,105,300
+C,9,Current_stress_level,3,70,300
+C,9,Current_stress_level,2,46,300
+C,9,Current_stress_level,5,41,300
+C,9,Current_stress_level,4,38,300
+C,10,Depression_level,1,118,300
+C,10,Depression_level,3,63,300
+C,10,Depression_level,2,57,300
+C,10,Depression_level,5,34,300
+C,10,Depression_level,4,28,300
+C,11,Anxiety_level,1,103,300
+C,11,Anxiety_level,3,68,300
+C,11,Anxiety_level,2,49,300
+C,11,Anxiety_level,4,45,300
+C,11,Anxiety_level,5,35,300
+C,12,Overwhelmed_by_academic_workload,Rarely,67,300
+C,12,Overwhelmed_by_academic_workload,Often,60,300
+C,12,Overwhelmed_by_academic_workload,Sometimes,60,300
+C,12,Overwhelmed_by_academic_workload,Never,58,300
+C,12,Overwhelmed_by_academic_workload,Always,55,300
+C,13,Used_counseling_services,Never,174,300
+C,13,Used_counseling_services,Occasionally,92,300
+C,13,Used_counseling_services,Frequently,34,300
+C,14,Family_history_of_health_issues,No,218,300
+C,14,Family_history_of_health_issues,Yes,82,300
+C,15,Strength_of_social_support,Moderate,141,300
+C,15,Strength_of_social_support,High,90,300
+C,15,Strength_of_social_support,Low,69,300
+C,16,Focus_on_academic_tasks,Always,130,300
+C,16,Focus_on_academic_tasks,Sometimes,74,300
+C,16,Focus_on_academic_tasks,Often,70,300
+C,16,Focus_on_academic_tasks,Rarely,19,300
+C,16,Focus_on_academic_tasks,Never,7,300
+C,17,Average_sleep_duration_per_night,5-6 hrs,159,300
+C,17,Average_sleep_duration_per_night,7-8 hrs,88,300
+C,17,Average_sleep_duration_per_night,<5 hrs,40,300
+C,17,Average_sleep_duration_per_night,>8 hrs,13,300
+C,18,Bedtime_on_regular_nights,After 12 AM,257,300
+C,18,Bedtime_on_regular_nights,11-12 AM,28,300
+C,18,Bedtime_on_regular_nights,10-11 PM,9,300
+C,18,Bedtime_on_regular_nights,Before 10 PM,6,300
+C,19,Sleep_quality,Good,159,300
+C,19,Sleep_quality,Average,115,300
+C,19,Sleep_quality,Poor,26,300
+C,20,Difficulty_falling_asleep,Sometimes,95,300
+C,20,Difficulty_falling_asleep,Rarely,71,300
+C,20,Difficulty_falling_asleep,Never,55,300
+C,20,Difficulty_falling_asleep,Almost Always,49,300
+C,20,Difficulty_falling_asleep,Often,30,300
+C,21,Use_of_electronic_devices_before_bed,Yes,277,300
+C,21,Use_of_electronic_devices_before_bed,No,23,300
+C,22,Night_time_caffeine_consumption,No,228,300
+C,22,Night_time_caffeine_consumption,Yes,72,300
+C,23,Daytime_sleepiness_during_classes,Never,130,300
+C,23,Daytime_sleepiness_during_classes,Rarely,105,300
+C,23,Daytime_sleepiness_during_classes,Often,48,300
+C,23,Daytime_sleepiness_during_classes,Always,17,300
+C,24,Hours_spent_daily_on_academic_activities,1-2 hrs,74,300
+C,24,Hours_spent_daily_on_academic_activities,<1 hrs,66,300
+C,24,Hours_spent_daily_on_academic_activities,>4 hrs,60,300
+C,24,Hours_spent_daily_on_academic_activities,2-3 hrs,57,300
+C,24,Hours_spent_daily_on_academic_activities,3-4 hrs,43,300
+C,25,Physical_activity_per_week,Moderate,169,300
+C,25,Physical_activity_per_week,Low,74,300
+C,25,Physical_activity_per_week,High,57,300
+C,26,Diet_quality,Average,184,300
+C,26,Diet_quality,Poor,65,300
+C,26,Diet_quality,Good,51,300
+C,27,Smoking_or_substance_use,Never,246,300
+C,27,Smoking_or_substance_use,Occasionally,44,300
+C,27,Smoking_or_substance_use,Frequently,10,300
+C,28,Chronic_illness,No,285,300
+C,28,Chronic_illness,Yes,15,300
+C,29,Awareness_of_recommended_sleep,Yes,253,300
+C,29,Awareness_of_recommended_sleep,No,47,300
+C,30,Skipped_class_due_to_poor_sleep_or_stress,No,203,300
+C,30,Skipped_class_due_to_poor_sleep_or_stress,Yes,97,300
+C,31,Impact_of_stress_on_academic_performance,No Impact,90,300
+C,31,Impact_of_stress_on_academic_performance,Very Positive,71,300
+C,31,Impact_of_stress_on_academic_performance,Somewhat Positive,61,300
+C,31,Impact_of_stress_on_academic_performance,Somewhat Negative,60,300
+C,31,Impact_of_stress_on_academic_performance,Very Negative,18,300
+D,1,What is your current age?,18-23,686,1000
+D,1,What is your current age?,24-29,261,1000
+D,1,What is your current age?,>29,35,1000
+D,1,What is your current age?,<18,18,1000
+D,2,How do you identify your gender?,Male,735,1000
+D,2,How do you identify your gender?,Female,265,1000
+D,3,What is your current degree level?,Undergraduate,847,1000
+D,3,What is your current degree level?,Postgraduate,153,1000
+D,4,What is your current Program/Department/Major?,Computer Science & IT,788,1000
+D,4,What is your current Program/Department/Major?,Engineering & Technology,52,1000
+D,4,What is your current Program/Department/Major?,Social Sciences & Humanities,42,1000
+D,4,What is your current Program/Department/Major?,Business & Commerce,37,1000
+D,4,What is your current Program/Department/Major?,Computer Science & IT ,37,1000
+D,4,What is your current Program/Department/Major?,Natural Sciences,25,1000
+D,4,What is your current Program/Department/Major?,Medical & Health Sciences,15,1000
+D,4,What is your current Program/Department/Major?,Business & Commerce ,2,1000
+D,4,What is your current Program/Department/Major?,Natural Sciences ,1,1000
+D,4,What is your current Program/Department/Major?, Computer Science & IT,1,1000
+D,5,Which year of study are you currently in?  ,1,279,1000
+D,5,Which year of study are you currently in?  ,2,272,1000
+D,5,Which year of study are you currently in?  ,4,255,1000
+D,5,Which year of study are you currently in?  ,3,194,1000
+D,6,What is your current CGPA range? ,3.00–3.49,384,1000
+D,6,What is your current CGPA range? ,3.50–3.74,250,1000
+D,6,What is your current CGPA range? ,3.75–4.00,189,1000
+D,6,What is your current CGPA range? ,2.50–2.99,137,1000
+D,6,What is your current CGPA range? ,Below 2.50,40,1000
+D,7,What is your/your family's average monthly income (BDT)?,30000–59999,385,1000
+D,7,What is your/your family's average monthly income (BDT)?,<30000,349,1000
+D,7,What is your/your family's average monthly income (BDT)?,60000–99999,163,1000
+D,7,What is your/your family's average monthly income (BDT)?,100000–149999,70,1000
+D,7,What is your/your family's average monthly income (BDT)?,>150000,33,1000
+D,8,"On average, how many hours do you study per day outside class?",3–4,367,1000
+D,8,"On average, how many hours do you study per day outside class?",1–2,343,1000
+D,8,"On average, how many hours do you study per day outside class?",<1,146,1000
+D,8,"On average, how many hours do you study per day outside class?",5–6,106,1000
+D,8,"On average, how many hours do you study per day outside class?",>6,38,1000
+D,9,"On average, online screen time (in hours) for entertainment purpose?",3–4,352,1000
+D,9,"On average, online screen time (in hours) for entertainment purpose?",1–2,303,1000
+D,9,"On average, online screen time (in hours) for entertainment purpose?",5–6,172,1000
+D,9,"On average, online screen time (in hours) for entertainment purpose?",>6,99,1000
+D,9,"On average, online screen time (in hours) for entertainment purpose?",<1,74,1000
+D,10,"On average, how many hours of sleep do you get everyday?",6–7,340,1000
+D,10,"On average, how many hours of sleep do you get everyday?",5–6,297,1000
+D,10,"On average, how many hours of sleep do you get everyday?",7–8,236,1000
+D,10,"On average, how many hours of sleep do you get everyday?",<5,71,1000
+D,10,"On average, how many hours of sleep do you get everyday?",>8,56,1000
+D,11,Do you currently have a part-time job or regular work responsibility (in hours)?,No,744,1000
+D,11,Do you currently have a part-time job or regular work responsibility (in hours)?,<20,183,1000
+D,11,Do you currently have a part-time job or regular work responsibility (in hours)?,>=20,73,1000
+D,12,Big Five Personality Traits: Items 1–10  [I am the life of the party.],Neutral,299,1000
+D,12,Big Five Personality Traits: Items 1–10  [I am the life of the party.],Disagree,280,1000
+D,12,Big Five Personality Traits: Items 1–10  [I am the life of the party.],Slightly agree,155,1000
+D,12,Big Five Personality Traits: Items 1–10  [I am the life of the party.],Agree,149,1000
+D,12,Big Five Personality Traits: Items 1–10  [I am the life of the party.],Slightly disagree,117,1000
+D,13,Big Five Personality Traits: Items 1–10  [I feel little concern for others.],Neutral,273,1000
+D,13,Big Five Personality Traits: Items 1–10  [I feel little concern for others.],Agree,217,1000
+D,13,Big Five Personality Traits: Items 1–10  [I feel little concern for others.],Disagree,191,1000
+D,13,Big Five Personality Traits: Items 1–10  [I feel little concern for others.],Slightly disagree,184,1000
+D,13,Big Five Personality Traits: Items 1–10  [I feel little concern for others.],Slightly agree,135,1000
+D,14,Big Five Personality Traits: Items 1–10  [I am always prepared.],Neutral,279,1000
+D,14,Big Five Personality Traits: Items 1–10  [I am always prepared.],Slightly agree,256,1000
+D,14,Big Five Personality Traits: Items 1–10  [I am always prepared.],Agree,232,1000
+D,14,Big Five Personality Traits: Items 1–10  [I am always prepared.],Slightly disagree,127,1000
+D,14,Big Five Personality Traits: Items 1–10  [I am always prepared.],Disagree,106,1000
+D,15,Big Five Personality Traits: Items 1–10  [I get stressed out easily.],Agree,326,1000
+D,15,Big Five Personality Traits: Items 1–10  [I get stressed out easily.],Slightly agree,197,1000
+D,15,Big Five Personality Traits: Items 1–10  [I get stressed out easily.],Neutral,176,1000
+D,15,Big Five Personality Traits: Items 1–10  [I get stressed out easily.],Disagree,155,1000
+D,15,Big Five Personality Traits: Items 1–10  [I get stressed out easily.],Slightly disagree,146,1000
+D,16,Big Five Personality Traits: Items 1–10  [I have a rich vocabulary.],Neutral,348,1000
+D,16,Big Five Personality Traits: Items 1–10  [I have a rich vocabulary.],Slightly agree,235,1000
+D,16,Big Five Personality Traits: Items 1–10  [I have a rich vocabulary.],Slightly disagree,168,1000
+D,16,Big Five Personality Traits: Items 1–10  [I have a rich vocabulary.],Disagree,141,1000
+D,16,Big Five Personality Traits: Items 1–10  [I have a rich vocabulary.],Agree,108,1000
+D,17,Big Five Personality Traits: Items 1–10  [I don’t talk a lot.],Agree,364,1000
+D,17,Big Five Personality Traits: Items 1–10  [I don’t talk a lot.],Neutral,240,1000
+D,17,Big Five Personality Traits: Items 1–10  [I don’t talk a lot.],Slightly agree,184,1000
+D,17,Big Five Personality Traits: Items 1–10  [I don’t talk a lot.],Slightly disagree,121,1000
+D,17,Big Five Personality Traits: Items 1–10  [I don’t talk a lot.],Disagree,91,1000
+D,18,Big Five Personality Traits: Items 1–10  [I am interested in people.],Agree,329,1000
+D,18,Big Five Personality Traits: Items 1–10  [I am interested in people.],Slightly agree,241,1000
+D,18,Big Five Personality Traits: Items 1–10  [I am interested in people.],Neutral,235,1000
+D,18,Big Five Personality Traits: Items 1–10  [I am interested in people.],Disagree,102,1000
+D,18,Big Five Personality Traits: Items 1–10  [I am interested in people.],Slightly disagree,93,1000
+D,19,Big Five Personality Traits: Items 1–10  [I leave my belongings around.],Disagree,384,1000
+D,19,Big Five Personality Traits: Items 1–10  [I leave my belongings around.],Agree,169,1000
+D,19,Big Five Personality Traits: Items 1–10  [I leave my belongings around.],Neutral,155,1000
+D,19,Big Five Personality Traits: Items 1–10  [I leave my belongings around.],Slightly disagree,155,1000
+D,19,Big Five Personality Traits: Items 1–10  [I leave my belongings around.],Slightly agree,137,1000
+D,20,Big Five Personality Traits: Items 1–10  [I am relaxed most of the time.],Agree,362,1000
+D,20,Big Five Personality Traits: Items 1–10  [I am relaxed most of the time.],Slightly agree,234,1000
+D,20,Big Five Personality Traits: Items 1–10  [I am relaxed most of the time.],Neutral,209,1000
+D,20,Big Five Personality Traits: Items 1–10  [I am relaxed most of the time.],Slightly disagree,110,1000
+D,20,Big Five Personality Traits: Items 1–10  [I am relaxed most of the time.],Disagree,85,1000
+D,21,Big Five Personality Traits: Items 1–10  [I have difficulty understanding abstract ideas.],Neutral,261,1000
+D,21,Big Five Personality Traits: Items 1–10  [I have difficulty understanding abstract ideas.],Slightly disagree,208,1000
+D,21,Big Five Personality Traits: Items 1–10  [I have difficulty understanding abstract ideas.],Slightly agree,198,1000
+D,21,Big Five Personality Traits: Items 1–10  [I have difficulty understanding abstract ideas.],Disagree,180,1000
+D,21,Big Five Personality Traits: Items 1–10  [I have difficulty understanding abstract ideas.],Agree,153,1000
+D,22,Big Five Personality Traits: Items 11-20 [I feel comfortable around people.],Agree,317,1000
+D,22,Big Five Personality Traits: Items 11-20 [I feel comfortable around people.],Neutral,261,1000
+D,22,Big Five Personality Traits: Items 11-20 [I feel comfortable around people.],Slightly agree,185,1000
+D,22,Big Five Personality Traits: Items 11-20 [I feel comfortable around people.],Slightly disagree,134,1000
+D,22,Big Five Personality Traits: Items 11-20 [I feel comfortable around people.],Disagree,103,1000
+D,23,Big Five Personality Traits: Items 11-20 [I insult people.],Disagree,750,1000
+D,23,Big Five Personality Traits: Items 11-20 [I insult people.],Slightly disagree,116,1000
+D,23,Big Five Personality Traits: Items 11-20 [I insult people.],Neutral,87,1000
+D,23,Big Five Personality Traits: Items 11-20 [I insult people.],Slightly agree,31,1000
+D,23,Big Five Personality Traits: Items 11-20 [I insult people.],Agree,16,1000
+D,24,Big Five Personality Traits: Items 11-20 [I pay attention to details.)],Agree,393,1000
+D,24,Big Five Personality Traits: Items 11-20 [I pay attention to details.)],Slightly agree,288,1000
+D,24,Big Five Personality Traits: Items 11-20 [I pay attention to details.)],Neutral,199,1000
+D,24,Big Five Personality Traits: Items 11-20 [I pay attention to details.)],Slightly disagree,70,1000
+D,24,Big Five Personality Traits: Items 11-20 [I pay attention to details.)],Disagree,50,1000
+D,25,Big Five Personality Traits: Items 11-20 [I worry about things.],Agree,422,1000
+D,25,Big Five Personality Traits: Items 11-20 [I worry about things.],Slightly agree,251,1000
+D,25,Big Five Personality Traits: Items 11-20 [I worry about things.],Neutral,178,1000
+D,25,Big Five Personality Traits: Items 11-20 [I worry about things.],Slightly disagree,83,1000
+D,25,Big Five Personality Traits: Items 11-20 [I worry about things.],Disagree,66,1000
+D,26,Big Five Personality Traits: Items 11-20 [I have a vivid imagination. ],Agree,436,1000
+D,26,Big Five Personality Traits: Items 11-20 [I have a vivid imagination. ],Slightly agree,271,1000
+D,26,Big Five Personality Traits: Items 11-20 [I have a vivid imagination. ],Neutral,214,1000
+D,26,Big Five Personality Traits: Items 11-20 [I have a vivid imagination. ],Slightly disagree,52,1000
+D,26,Big Five Personality Traits: Items 11-20 [I have a vivid imagination. ],Disagree,27,1000
+D,27,Big Five Personality Traits: Items 11-20 [I keep in the background. ],Agree,365,1000
+D,27,Big Five Personality Traits: Items 11-20 [I keep in the background. ],Slightly agree,221,1000
+D,27,Big Five Personality Traits: Items 11-20 [I keep in the background. ],Neutral,193,1000
+D,27,Big Five Personality Traits: Items 11-20 [I keep in the background. ],Slightly disagree,123,1000
+D,27,Big Five Personality Traits: Items 11-20 [I keep in the background. ],Disagree,98,1000
+D,28,Big Five Personality Traits: Items 11-20 [I sympathize with others’ feelings. ],Agree,521,1000
+D,28,Big Five Personality Traits: Items 11-20 [I sympathize with others’ feelings. ],Slightly agree,270,1000
+D,28,Big Five Personality Traits: Items 11-20 [I sympathize with others’ feelings. ],Neutral,142,1000
+D,28,Big Five Personality Traits: Items 11-20 [I sympathize with others’ feelings. ],Slightly disagree,40,1000
+D,28,Big Five Personality Traits: Items 11-20 [I sympathize with others’ feelings. ],Disagree,27,1000
+D,29,Big Five Personality Traits: Items 11-20 [I make a mess of things.],Agree,246,1000
+D,29,Big Five Personality Traits: Items 11-20 [I make a mess of things.],Slightly agree,221,1000
+D,29,Big Five Personality Traits: Items 11-20 [I make a mess of things.],Disagree,191,1000
+D,29,Big Five Personality Traits: Items 11-20 [I make a mess of things.],Neutral,189,1000
+D,29,Big Five Personality Traits: Items 11-20 [I make a mess of things.],Slightly disagree,153,1000
+D,30,Big Five Personality Traits: Items 11-20 [I seldom feel blue.],Neutral,265,1000
+D,30,Big Five Personality Traits: Items 11-20 [I seldom feel blue.],Disagree,235,1000
+D,30,Big Five Personality Traits: Items 11-20 [I seldom feel blue.],Slightly disagree,203,1000
+D,30,Big Five Personality Traits: Items 11-20 [I seldom feel blue.],Slightly agree,151,1000
+D,30,Big Five Personality Traits: Items 11-20 [I seldom feel blue.],Agree,146,1000
+D,31,Big Five Personality Traits: Items 11-20 [I am not interested in abstract ideas.],Disagree,403,1000
+D,31,Big Five Personality Traits: Items 11-20 [I am not interested in abstract ideas.],Slightly disagree,231,1000
+D,31,Big Five Personality Traits: Items 11-20 [I am not interested in abstract ideas.],Neutral,212,1000
+D,31,Big Five Personality Traits: Items 11-20 [I am not interested in abstract ideas.],Slightly agree,82,1000
+D,31,Big Five Personality Traits: Items 11-20 [I am not interested in abstract ideas.],Agree,72,1000
+D,32,Big Five Personality Traits: Items 21-30 [I start conversations.],Neutral,306,1000
+D,32,Big Five Personality Traits: Items 21-30 [I start conversations.],Disagree,215,1000
+D,32,Big Five Personality Traits: Items 21-30 [I start conversations.],Slightly disagree,172,1000
+D,32,Big Five Personality Traits: Items 21-30 [I start conversations.],Slightly agree,160,1000
+D,32,Big Five Personality Traits: Items 21-30 [I start conversations.],Agree,147,1000
+D,33,Big Five Personality Traits: Items 21-30 [I am not interested in other people’s problems.],Neutral,289,1000
+D,33,Big Five Personality Traits: Items 21-30 [I am not interested in other people’s problems.],Slightly disagree,236,1000
+D,33,Big Five Personality Traits: Items 21-30 [I am not interested in other people’s problems.],Disagree,206,1000
+D,33,Big Five Personality Traits: Items 21-30 [I am not interested in other people’s problems.],Slightly agree,137,1000
+D,33,Big Five Personality Traits: Items 21-30 [I am not interested in other people’s problems.],Agree,132,1000
+D,34,Big Five Personality Traits: Items 21-30 [I get chores done right away.],Neutral,271,1000
+D,34,Big Five Personality Traits: Items 21-30 [I get chores done right away.],Slightly agree,209,1000
+D,34,Big Five Personality Traits: Items 21-30 [I get chores done right away.],Slightly disagree,188,1000
+D,34,Big Five Personality Traits: Items 21-30 [I get chores done right away.],Agree,186,1000
+D,34,Big Five Personality Traits: Items 21-30 [I get chores done right away.],Disagree,146,1000
+D,35,Big Five Personality Traits: Items 21-30 [I am easily disturbed.],Neutral,231,1000
+D,35,Big Five Personality Traits: Items 21-30 [I am easily disturbed.],Agree,227,1000
+D,35,Big Five Personality Traits: Items 21-30 [I am easily disturbed.],Slightly agree,201,1000
+D,35,Big Five Personality Traits: Items 21-30 [I am easily disturbed.],Slightly disagree,171,1000
+D,35,Big Five Personality Traits: Items 21-30 [I am easily disturbed.],Disagree,170,1000
+D,36,Big Five Personality Traits: Items 21-30 [I have excellent ideas.],Agree,318,1000
+D,36,Big Five Personality Traits: Items 21-30 [I have excellent ideas.],Neutral,290,1000
+D,36,Big Five Personality Traits: Items 21-30 [I have excellent ideas.],Slightly agree,274,1000
+D,36,Big Five Personality Traits: Items 21-30 [I have excellent ideas.],Slightly disagree,78,1000
+D,36,Big Five Personality Traits: Items 21-30 [I have excellent ideas.],Disagree,40,1000
+D,37,Big Five Personality Traits: Items 21-30 [I have little to say.],Agree,316,1000
+D,37,Big Five Personality Traits: Items 21-30 [I have little to say.],Neutral,250,1000
+D,37,Big Five Personality Traits: Items 21-30 [I have little to say.],Slightly agree,217,1000
+D,37,Big Five Personality Traits: Items 21-30 [I have little to say.],Slightly disagree,121,1000
+D,37,Big Five Personality Traits: Items 21-30 [I have little to say.],Disagree,96,1000
+D,38,Big Five Personality Traits: Items 21-30 [I have a soft heart.],Agree,534,1000
+D,38,Big Five Personality Traits: Items 21-30 [I have a soft heart.],Neutral,203,1000
+D,38,Big Five Personality Traits: Items 21-30 [I have a soft heart.],Slightly agree,192,1000
+D,38,Big Five Personality Traits: Items 21-30 [I have a soft heart.],Slightly disagree,45,1000
+D,38,Big Five Personality Traits: Items 21-30 [I have a soft heart.],Disagree,26,1000
+D,39,Big Five Personality Traits: Items 21-30 [I often forget to put things back in their proper place.],Disagree,244,1000
+D,39,Big Five Personality Traits: Items 21-30 [I often forget to put things back in their proper place.],Agree,206,1000
+D,39,Big Five Personality Traits: Items 21-30 [I often forget to put things back in their proper place.],Neutral,204,1000
+D,39,Big Five Personality Traits: Items 21-30 [I often forget to put things back in their proper place.],Slightly disagree,177,1000
+D,39,Big Five Personality Traits: Items 21-30 [I often forget to put things back in their proper place.],Slightly agree,169,1000
+D,40,Big Five Personality Traits: Items 21-30 [I get upset easily.],Agree,281,1000
+D,40,Big Five Personality Traits: Items 21-30 [I get upset easily.],Neutral,209,1000
+D,40,Big Five Personality Traits: Items 21-30 [I get upset easily.],Disagree,181,1000
+D,40,Big Five Personality Traits: Items 21-30 [I get upset easily.],Slightly agree,168,1000
+D,40,Big Five Personality Traits: Items 21-30 [I get upset easily.],Slightly disagree,161,1000
+D,41,Big Five Personality Traits: Items 21-30 [I do not have a good imagination.],Disagree,430,1000
+D,41,Big Five Personality Traits: Items 21-30 [I do not have a good imagination.],Slightly disagree,246,1000
+D,41,Big Five Personality Traits: Items 21-30 [I do not have a good imagination.],Neutral,178,1000
+D,41,Big Five Personality Traits: Items 21-30 [I do not have a good imagination.],Agree,74,1000
+D,41,Big Five Personality Traits: Items 21-30 [I do not have a good imagination.],Slightly agree,72,1000
+D,42,Big Five Personality Traits: Items 31-40 [I talk to a lot of different people at parties. ],Disagree,278,1000
+D,42,Big Five Personality Traits: Items 31-40 [I talk to a lot of different people at parties. ],Neutral,244,1000
+D,42,Big Five Personality Traits: Items 31-40 [I talk to a lot of different people at parties. ],Slightly disagree,172,1000
+D,42,Big Five Personality Traits: Items 31-40 [I talk to a lot of different people at parties. ],Agree,165,1000
+D,42,Big Five Personality Traits: Items 31-40 [I talk to a lot of different people at parties. ],Slightly agree,141,1000
+D,43,Big Five Personality Traits: Items 31-40 [I am not really interested in others.],Neutral,302,1000
+D,43,Big Five Personality Traits: Items 31-40 [I am not really interested in others.],Slightly agree,193,1000
+D,43,Big Five Personality Traits: Items 31-40 [I am not really interested in others.],Slightly disagree,191,1000
+D,43,Big Five Personality Traits: Items 31-40 [I am not really interested in others.],Agree,172,1000
+D,43,Big Five Personality Traits: Items 31-40 [I am not really interested in others.],Disagree,142,1000
+D,44,Big Five Personality Traits: Items 31-40 [I like order.],Agree,605,1000
+D,44,Big Five Personality Traits: Items 31-40 [I like order.],Slightly agree,172,1000
+D,44,Big Five Personality Traits: Items 31-40 [I like order.],Neutral,153,1000
+D,44,Big Five Personality Traits: Items 31-40 [I like order.],Slightly disagree,40,1000
+D,44,Big Five Personality Traits: Items 31-40 [I like order.],Disagree,30,1000
+D,45,Big Five Personality Traits: Items 31-40 [I change my mood a lot.],Neutral,271,1000
+D,45,Big Five Personality Traits: Items 31-40 [I change my mood a lot.],Agree,250,1000
+D,45,Big Five Personality Traits: Items 31-40 [I change my mood a lot.],Slightly agree,197,1000
+D,45,Big Five Personality Traits: Items 31-40 [I change my mood a lot.],Disagree,142,1000
+D,45,Big Five Personality Traits: Items 31-40 [I change my mood a lot.],Slightly disagree,140,1000
+D,46,Big Five Personality Traits: Items 31-40 [I am quick to understand things.],Slightly agree,304,1000
+D,46,Big Five Personality Traits: Items 31-40 [I am quick to understand things.],Agree,299,1000
+D,46,Big Five Personality Traits: Items 31-40 [I am quick to understand things.],Neutral,260,1000
+D,46,Big Five Personality Traits: Items 31-40 [I am quick to understand things.],Slightly disagree,81,1000
+D,46,Big Five Personality Traits: Items 31-40 [I am quick to understand things.],Disagree,56,1000
+D,47,Big Five Personality Traits: Items 31-40 [I don’t like to draw attention to myself.],Agree,359,1000
+D,47,Big Five Personality Traits: Items 31-40 [I don’t like to draw attention to myself.],Neutral,239,1000
+D,47,Big Five Personality Traits: Items 31-40 [I don’t like to draw attention to myself.],Slightly agree,176,1000
+D,47,Big Five Personality Traits: Items 31-40 [I don’t like to draw attention to myself.],Slightly disagree,124,1000
+D,47,Big Five Personality Traits: Items 31-40 [I don’t like to draw attention to myself.],Disagree,102,1000
+D,48,Big Five Personality Traits: Items 31-40 [I take time out for others.],Agree,307,1000
+D,48,Big Five Personality Traits: Items 31-40 [I take time out for others.],Neutral,260,1000
+D,48,Big Five Personality Traits: Items 31-40 [I take time out for others.],Slightly agree,258,1000
+D,48,Big Five Personality Traits: Items 31-40 [I take time out for others.],Slightly disagree,101,1000
+D,48,Big Five Personality Traits: Items 31-40 [I take time out for others.],Disagree,74,1000
+D,49,Big Five Personality Traits: Items 31-40 [I shirk my duties.],Disagree,339,1000
+D,49,Big Five Personality Traits: Items 31-40 [I shirk my duties.],Slightly disagree,197,1000
+D,49,Big Five Personality Traits: Items 31-40 [I shirk my duties.],Neutral,187,1000
+D,49,Big Five Personality Traits: Items 31-40 [I shirk my duties.],Slightly agree,141,1000
+D,49,Big Five Personality Traits: Items 31-40 [I shirk my duties.],Agree,136,1000
+D,50,Big Five Personality Traits: Items 31-40 [I have frequent mood swings.],Disagree,266,1000
+D,50,Big Five Personality Traits: Items 31-40 [I have frequent mood swings.],Agree,221,1000
+D,50,Big Five Personality Traits: Items 31-40 [I have frequent mood swings.],Neutral,215,1000
+D,50,Big Five Personality Traits: Items 31-40 [I have frequent mood swings.],Slightly agree,149,1000
+D,50,Big Five Personality Traits: Items 31-40 [I have frequent mood swings.],Slightly disagree,149,1000
+D,51,Big Five Personality Traits: Items 31-40 [I use difficult words.],Disagree,318,1000
+D,51,Big Five Personality Traits: Items 31-40 [I use difficult words.],Neutral,296,1000
+D,51,Big Five Personality Traits: Items 31-40 [I use difficult words.],Slightly disagree,193,1000
+D,51,Big Five Personality Traits: Items 31-40 [I use difficult words.],Slightly agree,110,1000
+D,51,Big Five Personality Traits: Items 31-40 [I use difficult words.],Agree,83,1000
+D,52,Big Five Personality Traits: Items 41-50 [I don’t mind being the center of attention.],Neutral,269,1000
+D,52,Big Five Personality Traits: Items 41-50 [I don’t mind being the center of attention.],Agree,223,1000
+D,52,Big Five Personality Traits: Items 41-50 [I don’t mind being the center of attention.],Disagree,199,1000
+D,52,Big Five Personality Traits: Items 41-50 [I don’t mind being the center of attention.],Slightly disagree,158,1000
+D,52,Big Five Personality Traits: Items 41-50 [I don’t mind being the center of attention.],Slightly agree,151,1000
+D,53,Big Five Personality Traits: Items 41-50 [I feel others’ emotions.],Agree,416,1000
+D,53,Big Five Personality Traits: Items 41-50 [I feel others’ emotions.],Slightly agree,298,1000
+D,53,Big Five Personality Traits: Items 41-50 [I feel others’ emotions.],Neutral,189,1000
+D,53,Big Five Personality Traits: Items 41-50 [I feel others’ emotions.],Slightly disagree,58,1000
+D,53,Big Five Personality Traits: Items 41-50 [I feel others’ emotions.],Disagree,39,1000
+D,54,Big Five Personality Traits: Items 41-50 [I follow a schedule.],Neutral,275,1000
+D,54,Big Five Personality Traits: Items 41-50 [I follow a schedule.],Agree,233,1000
+D,54,Big Five Personality Traits: Items 41-50 [I follow a schedule.],Slightly agree,212,1000
+D,54,Big Five Personality Traits: Items 41-50 [I follow a schedule.],Slightly disagree,159,1000
+D,54,Big Five Personality Traits: Items 41-50 [I follow a schedule.],Disagree,121,1000
+D,55,Big Five Personality Traits: Items 41-50 [I get irritated easily.],Neutral,234,1000
+D,55,Big Five Personality Traits: Items 41-50 [I get irritated easily.],Disagree,212,1000
+D,55,Big Five Personality Traits: Items 41-50 [I get irritated easily.],Slightly disagree,197,1000
+D,55,Big Five Personality Traits: Items 41-50 [I get irritated easily.],Agree,187,1000
+D,55,Big Five Personality Traits: Items 41-50 [I get irritated easily.],Slightly agree,170,1000
+D,56,Big Five Personality Traits: Items 41-50 [I spend time reflecting on things.],Agree,469,1000
+D,56,Big Five Personality Traits: Items 41-50 [I spend time reflecting on things.],Slightly agree,286,1000
+D,56,Big Five Personality Traits: Items 41-50 [I spend time reflecting on things.],Neutral,166,1000
+D,56,Big Five Personality Traits: Items 41-50 [I spend time reflecting on things.],Slightly disagree,54,1000
+D,56,Big Five Personality Traits: Items 41-50 [I spend time reflecting on things.],Disagree,25,1000
+D,57,Big Five Personality Traits: Items 41-50 [I am quiet around strangers.],Agree,538,1000
+D,57,Big Five Personality Traits: Items 41-50 [I am quiet around strangers.],Slightly agree,181,1000
+D,57,Big Five Personality Traits: Items 41-50 [I am quiet around strangers.],Neutral,169,1000
+D,57,Big Five Personality Traits: Items 41-50 [I am quiet around strangers.],Slightly disagree,63,1000
+D,57,Big Five Personality Traits: Items 41-50 [I am quiet around strangers.],Disagree,49,1000
+D,58,Big Five Personality Traits: Items 41-50 [I make people feel at ease.],Agree,340,1000
+D,58,Big Five Personality Traits: Items 41-50 [I make people feel at ease.],Neutral,267,1000
+D,58,Big Five Personality Traits: Items 41-50 [I make people feel at ease.],Slightly agree,249,1000
+D,58,Big Five Personality Traits: Items 41-50 [I make people feel at ease.],Disagree,75,1000
+D,58,Big Five Personality Traits: Items 41-50 [I make people feel at ease.],Slightly disagree,69,1000
+D,59,Big Five Personality Traits: Items 41-50 [I am exacting in my work.],Agree,531,1000
+D,59,Big Five Personality Traits: Items 41-50 [I am exacting in my work.],Slightly agree,247,1000
+D,59,Big Five Personality Traits: Items 41-50 [I am exacting in my work.],Neutral,141,1000
+D,59,Big Five Personality Traits: Items 41-50 [I am exacting in my work.],Slightly disagree,54,1000
+D,59,Big Five Personality Traits: Items 41-50 [I am exacting in my work.],Disagree,27,1000
+D,60,Big Five Personality Traits: Items 41-50 [I often feel blue.],Neutral,245,1000
+D,60,Big Five Personality Traits: Items 41-50 [I often feel blue.],Agree,210,1000
+D,60,Big Five Personality Traits: Items 41-50 [I often feel blue.],Disagree,206,1000
+D,60,Big Five Personality Traits: Items 41-50 [I often feel blue.],Slightly disagree,179,1000
+D,60,Big Five Personality Traits: Items 41-50 [I often feel blue.],Slightly agree,160,1000
+D,61,Big Five Personality Traits: Items 41-50 [I am full of ideas.],Agree,354,1000
+D,61,Big Five Personality Traits: Items 41-50 [I am full of ideas.],Neutral,259,1000
+D,61,Big Five Personality Traits: Items 41-50 [I am full of ideas.],Slightly agree,253,1000
+D,61,Big Five Personality Traits: Items 41-50 [I am full of ideas.],Slightly disagree,75,1000
+D,61,Big Five Personality Traits: Items 41-50 [I am full of ideas.],Disagree,59,1000
+D,62,Academic Stress Items 1-9  [I am confident that I will be a successful student.],Strongly agree,427,1000
+D,62,Academic Stress Items 1-9  [I am confident that I will be a successful student.],Agree,296,1000
+D,62,Academic Stress Items 1-9  [I am confident that I will be a successful student.],Neutral,178,1000
+D,62,Academic Stress Items 1-9  [I am confident that I will be a successful student.],Disagree,52,1000
+D,62,Academic Stress Items 1-9  [I am confident that I will be a successful student.],Strongly disagree,47,1000
+D,63,Academic Stress Items 1-9  [I am confident that I will be successful in my future career.],Strongly agree,476,1000
+D,63,Academic Stress Items 1-9  [I am confident that I will be successful in my future career.],Agree,287,1000
+D,63,Academic Stress Items 1-9  [I am confident that I will be successful in my future career.],Neutral,163,1000
+D,63,Academic Stress Items 1-9  [I am confident that I will be successful in my future career.],Disagree,45,1000
+D,63,Academic Stress Items 1-9  [I am confident that I will be successful in my future career.],Strongly disagree,29,1000
+D,64,Academic Stress Items 1-9  [I can make academic decisions easily.],Agree,306,1000
+D,64,Academic Stress Items 1-9  [I can make academic decisions easily.],Neutral,286,1000
+D,64,Academic Stress Items 1-9  [I can make academic decisions easily.],Strongly agree,261,1000
+D,64,Academic Stress Items 1-9  [I can make academic decisions easily.],Disagree,91,1000
+D,64,Academic Stress Items 1-9  [I can make academic decisions easily.],Strongly disagree,56,1000
+D,65,Academic Stress Items 1-9  [The time allocated to classes and academic work is enough.],Agree,284,1000
+D,65,Academic Stress Items 1-9  [The time allocated to classes and academic work is enough.],Strongly agree,252,1000
+D,65,Academic Stress Items 1-9  [The time allocated to classes and academic work is enough.],Neutral,237,1000
+D,65,Academic Stress Items 1-9  [The time allocated to classes and academic work is enough.],Disagree,143,1000
+D,65,Academic Stress Items 1-9  [The time allocated to classes and academic work is enough.],Strongly disagree,84,1000
+D,66,Academic Stress Items 1-9  [I have enough time to relax after academic work.],Agree,238,1000
+D,66,Academic Stress Items 1-9  [I have enough time to relax after academic work.],Neutral,227,1000
+D,66,Academic Stress Items 1-9  [I have enough time to relax after academic work.],Disagree,189,1000
+D,66,Academic Stress Items 1-9  [I have enough time to relax after academic work.],Strongly agree,181,1000
+D,66,Academic Stress Items 1-9  [I have enough time to relax after academic work.],Strongly disagree,165,1000
+D,67,Academic Stress Items 1-9  [My teachers are critical of my academic performance.],Neutral,374,1000
+D,67,Academic Stress Items 1-9  [My teachers are critical of my academic performance.],Strongly disagree,196,1000
+D,67,Academic Stress Items 1-9  [My teachers are critical of my academic performance.],Disagree,168,1000
+D,67,Academic Stress Items 1-9  [My teachers are critical of my academic performance.],Agree,161,1000
+D,67,Academic Stress Items 1-9  [My teachers are critical of my academic performance.],Strongly agree,101,1000
+D,68,Academic Stress Items 1-9  [I fear failing courses this year.],Strongly disagree,390,1000
+D,68,Academic Stress Items 1-9  [I fear failing courses this year.],Disagree,171,1000
+D,68,Academic Stress Items 1-9  [I fear failing courses this year.],Neutral,161,1000
+D,68,Academic Stress Items 1-9  [I fear failing courses this year.],Strongly agree,144,1000
+D,68,Academic Stress Items 1-9  [I fear failing courses this year.],Agree,134,1000
+D,69,Academic Stress Items 1-9  [I think that my worry about examinations is a weakness of character.],Strongly agree,241,1000
+D,69,Academic Stress Items 1-9  [I think that my worry about examinations is a weakness of character.],Neutral,229,1000
+D,69,Academic Stress Items 1-9  [I think that my worry about examinations is a weakness of character.],Agree,224,1000
+D,69,Academic Stress Items 1-9  [I think that my worry about examinations is a weakness of character.],Strongly disagree,172,1000
+D,69,Academic Stress Items 1-9  [I think that my worry about examinations is a weakness of character.],Disagree,134,1000
+D,70,Academic Stress Items 1-9  [Teachers have unrealistic expectations of me.],Neutral,340,1000
+D,70,Academic Stress Items 1-9  [Teachers have unrealistic expectations of me.],Strongly disagree,289,1000
+D,70,Academic Stress Items 1-9  [Teachers have unrealistic expectations of me.],Disagree,202,1000
+D,70,Academic Stress Items 1-9  [Teachers have unrealistic expectations of me.],Agree,86,1000
+D,70,Academic Stress Items 1-9  [Teachers have unrealistic expectations of me.],Strongly agree,83,1000
+D,71,Academic Stress Items 10-18 [The size of the curriculum/workload is excessive.],Agree,291,1000
+D,71,Academic Stress Items 10-18 [The size of the curriculum/workload is excessive.],Neutral,264,1000
+D,71,Academic Stress Items 10-18 [The size of the curriculum/workload is excessive.],Strongly agree,235,1000
+D,71,Academic Stress Items 10-18 [The size of the curriculum/workload is excessive.],Disagree,145,1000
+D,71,Academic Stress Items 10-18 [The size of the curriculum/workload is excessive.],Strongly disagree,65,1000
+D,72,Academic Stress Items 10-18 [I believe that the amount of work assignment is too much.],Neutral,306,1000
+D,72,Academic Stress Items 10-18 [I believe that the amount of work assignment is too much.],Agree,270,1000
+D,72,Academic Stress Items 10-18 [I believe that the amount of work assignment is too much.],Disagree,177,1000
+D,72,Academic Stress Items 10-18 [I believe that the amount of work assignment is too much.],Strongly agree,169,1000
+D,72,Academic Stress Items 10-18 [I believe that the amount of work assignment is too much.],Strongly disagree,78,1000
+D,73,Academic Stress Items 10-18 [I am unable to catch up if I get behind in my academic work.],Agree,263,1000
+D,73,Academic Stress Items 10-18 [I am unable to catch up if I get behind in my academic work.],Disagree,210,1000
+D,73,Academic Stress Items 10-18 [I am unable to catch up if I get behind in my academic work.],Neutral,197,1000
+D,73,Academic Stress Items 10-18 [I am unable to catch up if I get behind in my academic work.],Strongly agree,185,1000
+D,73,Academic Stress Items 10-18 [I am unable to catch up if I get behind in my academic work.],Strongly disagree,145,1000
+D,74,Academic Stress Items 10-18 [The unrealistic expectations of my parents stress me out.],Strongly disagree,244,1000
+D,74,Academic Stress Items 10-18 [The unrealistic expectations of my parents stress me out.],Neutral,217,1000
+D,74,Academic Stress Items 10-18 [The unrealistic expectations of my parents stress me out.],Agree,185,1000
+D,74,Academic Stress Items 10-18 [The unrealistic expectations of my parents stress me out.],Strongly agree,183,1000
+D,74,Academic Stress Items 10-18 [The unrealistic expectations of my parents stress me out.],Disagree,171,1000
+D,75,Academic Stress Items 10-18 [Competition with my peers for grades is quite intense.],Neutral,255,1000
+D,75,Academic Stress Items 10-18 [Competition with my peers for grades is quite intense.],Agree,248,1000
+D,75,Academic Stress Items 10-18 [Competition with my peers for grades is quite intense.],Strongly agree,199,1000
+D,75,Academic Stress Items 10-18 [Competition with my peers for grades is quite intense.],Strongly disagree,154,1000
+D,75,Academic Stress Items 10-18 [Competition with my peers for grades is quite intense.],Disagree,144,1000
+D,76,Academic Stress Items 10-18 [The examination questions are usually difficult.],Neutral,368,1000
+D,76,Academic Stress Items 10-18 [The examination questions are usually difficult.],Agree,275,1000
+D,76,Academic Stress Items 10-18 [The examination questions are usually difficult.],Disagree,148,1000
+D,76,Academic Stress Items 10-18 [The examination questions are usually difficult.],Strongly agree,124,1000
+D,76,Academic Stress Items 10-18 [The examination questions are usually difficult.],Strongly disagree,85,1000
+D,77,Academic Stress Items 10-18 [Examination time is short to complete the answers.],Neutral,289,1000
+D,77,Academic Stress Items 10-18 [Examination time is short to complete the answers.],Agree,231,1000
+D,77,Academic Stress Items 10-18 [Examination time is short to complete the answers.],Disagree,190,1000
+D,77,Academic Stress Items 10-18 [Examination time is short to complete the answers.],Strongly disagree,147,1000
+D,77,Academic Stress Items 10-18 [Examination time is short to complete the answers.],Strongly agree,143,1000
+D,78,Academic Stress Items 10-18 [Examination times are very stressful to me.],Agree,292,1000
+D,78,Academic Stress Items 10-18 [Examination times are very stressful to me.],Strongly agree,270,1000
+D,78,Academic Stress Items 10-18 [Examination times are very stressful to me.],Neutral,224,1000
+D,78,Academic Stress Items 10-18 [Examination times are very stressful to me.],Disagree,123,1000
+D,78,Academic Stress Items 10-18 [Examination times are very stressful to me.],Strongly disagree,91,1000
+D,79,"Academic Stress Items 10-18 [Even if I pass my exams, I am worried about getting a job.]",Strongly agree,413,1000
+D,79,"Academic Stress Items 10-18 [Even if I pass my exams, I am worried about getting a job.]",Agree,246,1000
+D,79,"Academic Stress Items 10-18 [Even if I pass my exams, I am worried about getting a job.]",Neutral,163,1000
+D,79,"Academic Stress Items 10-18 [Even if I pass my exams, I am worried about getting a job.]",Strongly disagree,98,1000
+D,79,"Academic Stress Items 10-18 [Even if I pass my exams, I am worried about getting a job.]",Disagree,80,1000
+D,80,"Tuckman Procrastination Scale: Items 1–8   [I needlessly delay finishing jobs, even when they’re important.]",That’s not my tendency,331,1000
+D,80,"Tuckman Procrastination Scale: Items 1–8   [I needlessly delay finishing jobs, even when they’re important.]",That’s not me for sure,245,1000
+D,80,"Tuckman Procrastination Scale: Items 1–8   [I needlessly delay finishing jobs, even when they’re important.]",That’s my tendency,219,1000
+D,80,"Tuckman Procrastination Scale: Items 1–8   [I needlessly delay finishing jobs, even when they’re important.]",That’s me for sure,205,1000
+D,81,Tuckman Procrastination Scale: Items 1–8   [I postpone starting in on things I don’t like to do.],That’s me for sure,382,1000
+D,81,Tuckman Procrastination Scale: Items 1–8   [I postpone starting in on things I don’t like to do.],That’s my tendency,355,1000
+D,81,Tuckman Procrastination Scale: Items 1–8   [I postpone starting in on things I don’t like to do.],That’s not my tendency,184,1000
+D,81,Tuckman Procrastination Scale: Items 1–8   [I postpone starting in on things I don’t like to do.],That’s not me for sure,79,1000
+D,82,"Tuckman Procrastination Scale: Items 1–8   [When I have a deadline, I wait until the last minute.]",That’s me for sure,295,1000
+D,82,"Tuckman Procrastination Scale: Items 1–8   [When I have a deadline, I wait until the last minute.]",That’s my tendency,277,1000
+D,82,"Tuckman Procrastination Scale: Items 1–8   [When I have a deadline, I wait until the last minute.]",That’s not my tendency,246,1000
+D,82,"Tuckman Procrastination Scale: Items 1–8   [When I have a deadline, I wait until the last minute.]",That’s not me for sure,182,1000
+D,83,Tuckman Procrastination Scale: Items 1–8   [I delay making tough decisions.],That’s me for sure,334,1000
+D,83,Tuckman Procrastination Scale: Items 1–8   [I delay making tough decisions.],That’s my tendency,316,1000
+D,83,Tuckman Procrastination Scale: Items 1–8   [I delay making tough decisions.],That’s not my tendency,229,1000
+D,83,Tuckman Procrastination Scale: Items 1–8   [I delay making tough decisions.],That’s not me for sure,121,1000
+D,84,Tuckman Procrastination Scale: Items 1–8   [I keep putting off improving my work habits.],That’s my tendency,292,1000
+D,84,Tuckman Procrastination Scale: Items 1–8   [I keep putting off improving my work habits.],That’s not my tendency,278,1000
+D,84,Tuckman Procrastination Scale: Items 1–8   [I keep putting off improving my work habits.],That’s me for sure,250,1000
+D,84,Tuckman Procrastination Scale: Items 1–8   [I keep putting off improving my work habits.],That’s not me for sure,180,1000
+D,85,Tuckman Procrastination Scale: Items 1–8   [I manage to find an excuse for not doing something.],That’s not me for sure,320,1000
+D,85,Tuckman Procrastination Scale: Items 1–8   [I manage to find an excuse for not doing something.],That’s not my tendency,304,1000
+D,85,Tuckman Procrastination Scale: Items 1–8   [I manage to find an excuse for not doing something.],That’s my tendency,214,1000
+D,85,Tuckman Procrastination Scale: Items 1–8   [I manage to find an excuse for not doing something.],That’s me for sure,162,1000
+D,86,"Tuckman Procrastination Scale: Items 1–8   [I put the necessary time into even boring tasks, like studying.]",That’s my tendency,392,1000
+D,86,"Tuckman Procrastination Scale: Items 1–8   [I put the necessary time into even boring tasks, like studying.]",That’s me for sure,276,1000
+D,86,"Tuckman Procrastination Scale: Items 1–8   [I put the necessary time into even boring tasks, like studying.]",That’s not my tendency,227,1000
+D,86,"Tuckman Procrastination Scale: Items 1–8   [I put the necessary time into even boring tasks, like studying.]",That’s not me for sure,105,1000
+D,87,Tuckman Procrastination Scale: Items 1–8   [I am an incurable time waster.],That’s not me for sure,271,1000
+D,87,Tuckman Procrastination Scale: Items 1–8   [I am an incurable time waster.],That’s me for sure,251,1000
+D,87,Tuckman Procrastination Scale: Items 1–8   [I am an incurable time waster.],That’s not my tendency,244,1000
+D,87,Tuckman Procrastination Scale: Items 1–8   [I am an incurable time waster.],That’s my tendency,234,1000
+D,88,Tuckman Procrastination Scale: Items 8–16   [I’m a time waster now but I can’t seem to do anything about it.],That’s not my tendency,294,1000
+D,88,Tuckman Procrastination Scale: Items 8–16   [I’m a time waster now but I can’t seem to do anything about it.],That’s me for sure,263,1000
+D,88,Tuckman Procrastination Scale: Items 8–16   [I’m a time waster now but I can’t seem to do anything about it.],That’s my tendency,247,1000
+D,88,Tuckman Procrastination Scale: Items 8–16   [I’m a time waster now but I can’t seem to do anything about it.],That’s not me for sure,196,1000
+D,89,"Tuckman Procrastination Scale: Items 8–16   [When something’s too tough to tackle, I believe in postponing it.]",That’s not my tendency,328,1000
+D,89,"Tuckman Procrastination Scale: Items 8–16   [When something’s too tough to tackle, I believe in postponing it.]",That’s my tendency,270,1000
+D,89,"Tuckman Procrastination Scale: Items 8–16   [When something’s too tough to tackle, I believe in postponing it.]",That’s not me for sure,242,1000
+D,89,"Tuckman Procrastination Scale: Items 8–16   [When something’s too tough to tackle, I believe in postponing it.]",That’s me for sure,160,1000
+D,90,Tuckman Procrastination Scale: Items 8–16   [I promise myself I’ll do something and then drag my feet.],That’s my tendency,305,1000
+D,90,Tuckman Procrastination Scale: Items 8–16   [I promise myself I’ll do something and then drag my feet.],That’s not my tendency,259,1000
+D,90,Tuckman Procrastination Scale: Items 8–16   [I promise myself I’ll do something and then drag my feet.],That’s me for sure,249,1000
+D,90,Tuckman Procrastination Scale: Items 8–16   [I promise myself I’ll do something and then drag my feet.],That’s not me for sure,187,1000
+D,91,"Tuckman Procrastination Scale: Items 8–16   [Whenever I make a plan of action, I follow it.]",That’s my tendency,414,1000
+D,91,"Tuckman Procrastination Scale: Items 8–16   [Whenever I make a plan of action, I follow it.]",That’s me for sure,308,1000
+D,91,"Tuckman Procrastination Scale: Items 8–16   [Whenever I make a plan of action, I follow it.]",That’s not my tendency,193,1000
+D,91,"Tuckman Procrastination Scale: Items 8–16   [Whenever I make a plan of action, I follow it.]",That’s not me for sure,85,1000
+D,92,"Tuckman Procrastination Scale: Items 8–16   [Even though I hate myself if I don’t get started, it doesn’t get me going.]",That’s not my tendency,304,1000
+D,92,"Tuckman Procrastination Scale: Items 8–16   [Even though I hate myself if I don’t get started, it doesn’t get me going.]",That’s my tendency,274,1000
+D,92,"Tuckman Procrastination Scale: Items 8–16   [Even though I hate myself if I don’t get started, it doesn’t get me going.]",That’s me for sure,229,1000
+D,92,"Tuckman Procrastination Scale: Items 8–16   [Even though I hate myself if I don’t get started, it doesn’t get me going.]",That’s not me for sure,193,1000
+D,93,Tuckman Procrastination Scale: Items 8–16   [I always finish important jobs with time to spare.],That’s my tendency,365,1000
+D,93,Tuckman Procrastination Scale: Items 8–16   [I always finish important jobs with time to spare.],That’s me for sure,280,1000
+D,93,Tuckman Procrastination Scale: Items 8–16   [I always finish important jobs with time to spare.],That’s not my tendency,227,1000
+D,93,Tuckman Procrastination Scale: Items 8–16   [I always finish important jobs with time to spare.],That’s not me for sure,128,1000
+D,94,Tuckman Procrastination Scale: Items 8–16   [I get stuck in neutral even though I know how important it is to get started.],That’s my tendency,319,1000
+D,94,Tuckman Procrastination Scale: Items 8–16   [I get stuck in neutral even though I know how important it is to get started.],That’s me for sure,262,1000
+D,94,Tuckman Procrastination Scale: Items 8–16   [I get stuck in neutral even though I know how important it is to get started.],That’s not my tendency,234,1000
+D,94,Tuckman Procrastination Scale: Items 8–16   [I get stuck in neutral even though I know how important it is to get started.],That’s not me for sure,185,1000
+D,95,Tuckman Procrastination Scale: Items 8–16   [Putting something off until tomorrow is not the way I do it.],That’s not my tendency,327,1000
+D,95,Tuckman Procrastination Scale: Items 8–16   [Putting something off until tomorrow is not the way I do it.],That’s my tendency,270,1000
+D,95,Tuckman Procrastination Scale: Items 8–16   [Putting something off until tomorrow is not the way I do it.],That’s not me for sure,202,1000
+D,95,Tuckman Procrastination Scale: Items 8–16   [Putting something off until tomorrow is not the way I do it.],That’s me for sure,201,1000
+E,1,Gender ,Female,368,610
+E,1,Gender ,Male,242,610
+E,3,Marital Status,Single,547,610
+E,3,Marital Status,Married,63,610
+E,4,Stage of study,Stage 3,180,610
+E,4,Stage of study,Stage 4,176,610
+E,4,Stage of study,Stage 2,174,610
+E,4,Stage of study,Stage 1,73,610
+E,4,Stage of study,Master student,6,610
+E,4,Stage of study,PhD student,1,610
+E,5,1) I feel nervous before or during exams,Always,254,610
+E,5,1) I feel nervous before or during exams,Sometimes,147,610
+E,5,1) I feel nervous before or during exams,Often,135,610
+E,5,1) I feel nervous before or during exams,Rarely,54,610
+E,5,1) I feel nervous before or during exams,Never,20,610
+E,6,2) I find it difficult to fall asleep because of thinking about studying or exams.,Sometimes,172,610
+E,6,2) I find it difficult to fall asleep because of thinking about studying or exams.,Often,161,610
+E,6,2) I find it difficult to fall asleep because of thinking about studying or exams.,Always,158,610
+E,6,2) I find it difficult to fall asleep because of thinking about studying or exams.,Rarely,78,610
+E,6,2) I find it difficult to fall asleep because of thinking about studying or exams.,Never,41,610
+E,7,3) I have trouble concentrating during lectures.,Sometimes,230,610
+E,7,3) I have trouble concentrating during lectures.,Always,136,610
+E,7,3) I have trouble concentrating during lectures.,Often,125,610
+E,7,3) I have trouble concentrating during lectures.,Rarely,90,610
+E,7,3) I have trouble concentrating during lectures.,Never,29,610
+E,8,4) My mind gets distracted quickly when I start studying.,Sometimes,186,610
+E,8,4) My mind gets distracted quickly when I start studying.,Always,173,610
+E,8,4) My mind gets distracted quickly when I start studying.,Often,143,610
+E,8,4) My mind gets distracted quickly when I start studying.,Rarely,81,610
+E,8,4) My mind gets distracted quickly when I start studying.,Never,27,610
+E,9,5) I feel overly nervous or irritable due to the pressure of studying.,Always,204,610
+E,9,5) I feel overly nervous or irritable due to the pressure of studying.,Often,147,610
+E,9,5) I feel overly nervous or irritable due to the pressure of studying.,Sometimes,132,610
+E,9,5) I feel overly nervous or irritable due to the pressure of studying.,Rarely,80,610
+E,9,5) I feel overly nervous or irritable due to the pressure of studying.,Never,47,610
+E,10,6) My mood changes significantly during the exam period.,Always,264,610
+E,10,6) My mood changes significantly during the exam period.,Often,125,610
+E,10,6) My mood changes significantly during the exam period.,Sometimes,121,610
+E,10,6) My mood changes significantly during the exam period.,Rarely,66,610
+E,10,6) My mood changes significantly during the exam period.,Never,34,610
+E,11,7) I find the curriculum too difficult for me to grasp,Sometimes,185,610
+E,11,7) I find the curriculum too difficult for me to grasp,Often,118,610
+E,11,7) I find the curriculum too difficult for me to grasp,Rarely,115,610
+E,11,7) I find the curriculum too difficult for me to grasp,Always,106,610
+E,11,7) I find the curriculum too difficult for me to grasp,Never,86,610
+E,12,8) I feel helpless when materials accumulate or university projects,Always,194,610
+E,12,8) I feel helpless when materials accumulate or university projects,Often,165,610
+E,12,8) I feel helpless when materials accumulate or university projects,Sometimes,135,610
+E,12,8) I feel helpless when materials accumulate or university projects,Rarely,79,610
+E,12,8) I feel helpless when materials accumulate or university projects,Never,37,610
+E,13,9) Tuition fees or living costs are a psychological burden on me.,Always,179,610
+E,13,9) Tuition fees or living costs are a psychological burden on me.,Sometimes,133,610
+E,13,9) Tuition fees or living costs are a psychological burden on me.,Often,105,610
+E,13,9) Tuition fees or living costs are a psychological burden on me.,Rarely,100,610
+E,13,9) Tuition fees or living costs are a psychological burden on me.,Never,93,610
+E,14,10) Financial pressures affect my concentration and academic level.,Never,138,610
+E,14,10) Financial pressures affect my concentration and academic level.,Sometimes,123,610
+E,14,10) Financial pressures affect my concentration and academic level.,Always,121,610
+E,14,10) Financial pressures affect my concentration and academic level.,Rarely,114,610
+E,14,10) Financial pressures affect my concentration and academic level.,Often,114,610
+E,15,11) I feel isolated or lonely within the university.,Never,249,610
+E,15,11) I feel isolated or lonely within the university.,Sometimes,133,610
+E,15,11) I feel isolated or lonely within the university.,Rarely,111,610
+E,15,11) I feel isolated or lonely within the university.,Always,65,610
+E,15,11) I feel isolated or lonely within the university.,Often,52,610
+E,16,12) I find it difficult to make friends or have positive relationships with colleagues.,Never,288,610
+E,16,12) I find it difficult to make friends or have positive relationships with colleagues.,Sometimes,103,610
+E,16,12) I find it difficult to make friends or have positive relationships with colleagues.,Rarely,96,610
+E,16,12) I find it difficult to make friends or have positive relationships with colleagues.,Often,64,610
+E,16,12) I find it difficult to make friends or have positive relationships with colleagues.,Always,59,610
+E,17,13) I feel that my relationship with some professors is causing me psychological pressure.,Never,320,610
+E,17,13) I feel that my relationship with some professors is causing me psychological pressure.,Rarely,120,610
+E,17,13) I feel that my relationship with some professors is causing me psychological pressure.,Sometimes,109,610
+E,17,13) I feel that my relationship with some professors is causing me psychological pressure.,Often,33,610
+E,17,13) I feel that my relationship with some professors is causing me psychological pressure.,Always,28,610
+E,18,14) I feel sad or lose motivation to continue studying.,Sometimes,167,610
+E,18,14) I feel sad or lose motivation to continue studying.,Never,131,610
+E,18,14) I feel sad or lose motivation to continue studying.,Rarely,125,610
+E,18,14) I feel sad or lose motivation to continue studying.,Often,100,610
+E,18,14) I feel sad or lose motivation to continue studying.,Always,87,610
+E,19,15) Suffer from insomnia or difficulty sleeping due to constant thinking about university.,Sometimes,161,610
+E,19,15) Suffer from insomnia or difficulty sleeping due to constant thinking about university.,Never,157,610
+E,19,15) Suffer from insomnia or difficulty sleeping due to constant thinking about university.,Rarely,111,610
+E,19,15) Suffer from insomnia or difficulty sleeping due to constant thinking about university.,Always,97,610
+E,19,15) Suffer from insomnia or difficulty sleeping due to constant thinking about university.,Often,84,610
+F,3,mental_health_history,0,558,1100
+F,3,mental_health_history,1,542,1100
+F,5,headache,1,331,1100
+F,5,headache,3,287,1100
+F,5,headache,2,181,1100
+F,5,headache,4,140,1100
+F,5,headache,5,129,1100
+F,5,headache,0,32,1100
+F,6,blood_pressure,3,500,1100
+F,6,blood_pressure,1,300,1100
+F,6,blood_pressure,2,300,1100
+F,7,sleep_quality,1,328,1100
+F,7,sleep_quality,5,192,1100
+F,7,sleep_quality,2,188,1100
+F,7,sleep_quality,4,188,1100
+F,7,sleep_quality,3,170,1100
+F,7,sleep_quality,0,34,1100
+F,8,breathing_problem,2,325,1100
+F,8,breathing_problem,4,287,1100
+F,8,breathing_problem,1,179,1100
+F,8,breathing_problem,3,139,1100
+F,8,breathing_problem,5,127,1100
+F,8,breathing_problem,0,43,1100
+F,9,noise_level,2,313,1100
+F,9,noise_level,3,289,1100
+F,9,noise_level,1,188,1100
+F,9,noise_level,4,137,1100
+F,9,noise_level,5,137,1100
+F,9,noise_level,0,36,1100
+F,10,living_conditions,2,346,1100
+F,10,living_conditions,3,327,1100
+F,10,living_conditions,4,189,1100
+F,10,living_conditions,1,176,1100
+F,10,living_conditions,5,33,1100
+F,10,living_conditions,0,29,1100
+F,11,safety,2,348,1100
+F,11,safety,4,184,1100
+F,11,safety,1,184,1100
+F,11,safety,3,180,1100
+F,11,safety,5,171,1100
+F,11,safety,0,33,1100
+F,12,basic_needs,2,335,1100
+F,12,basic_needs,3,190,1100
+F,12,basic_needs,5,189,1100
+F,12,basic_needs,1,173,1100
+F,12,basic_needs,4,173,1100
+F,12,basic_needs,0,40,1100
+F,13,academic_performance,2,348,1100
+F,13,academic_performance,4,188,1100
+F,13,academic_performance,1,185,1100
+F,13,academic_performance,5,182,1100
+F,13,academic_performance,3,169,1100
+F,13,academic_performance,0,28,1100
+F,14,study_load,2,333,1100
+F,14,study_load,3,275,1100
+F,14,study_load,1,185,1100
+F,14,study_load,4,142,1100
+F,14,study_load,5,128,1100
+F,14,study_load,0,37,1100
+F,15,teacher_student_relationship,2,353,1100
+F,15,teacher_student_relationship,4,192,1100
+F,15,teacher_student_relationship,1,190,1100
+F,15,teacher_student_relationship,3,183,1100
+F,15,teacher_student_relationship,5,140,1100
+F,15,teacher_student_relationship,0,42,1100
+F,16,future_career_concerns,1,327,1100
+F,16,future_career_concerns,2,199,1100
+F,16,future_career_concerns,5,186,1100
+F,16,future_career_concerns,4,185,1100
+F,16,future_career_concerns,3,173,1100
+F,16,future_career_concerns,0,30,1100
+F,17,social_support,3,458,1100
+F,17,social_support,1,412,1100
+F,17,social_support,2,142,1100
+F,17,social_support,0,88,1100
+F,18,peer_pressure,2,355,1100
+F,18,peer_pressure,5,181,1100
+F,18,peer_pressure,1,181,1100
+F,18,peer_pressure,4,174,1100
+F,18,peer_pressure,3,172,1100
+F,18,peer_pressure,0,37,1100
+F,19,extracurricular_activities,2,332,1100
+F,19,extracurricular_activities,4,198,1100
+F,19,extracurricular_activities,1,184,1100
+F,19,extracurricular_activities,3,178,1100
+F,19,extracurricular_activities,5,174,1100
+F,19,extracurricular_activities,0,34,1100
+F,20,bullying,1,335,1100
+F,20,bullying,3,199,1100
+F,20,bullying,4,187,1100
+F,20,bullying,5,173,1100
+F,20,bullying,2,167,1100
+F,20,bullying,0,39,1100
+F,21,stress_level,0,373,1100
+F,21,stress_level,2,369,1100
+F,21,stress_level,1,358,1100

@@ -1,0 +1,16 @@
+{
+  "prefix": {
+    "fact_submission": 190,
+    "fact_answer": 3812,
+    "fact_import": 6
+  },
+  "increment": {
+    "fact_submission": 4057,
+    "fact_answer": 77604,
+    "fact_import": 6
+  },
+  "retry_inserts": 0,
+  "kept_prior_version_on_failure": true,
+  "reconciled_checks": 27,
+  "answer_cells": 81416
+}

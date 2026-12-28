@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.env.*
+.runtime
+raw
+reference
+**/__pycache__
+**/.ipynb_checkpoints
+.ruff_cache
+.streamlit
+notebooks
+reports/phase1
+reports/phase2
+*.dump

@@ -1,0 +1,191 @@
+{
+  "captured_utc": "2026-12-25T03:46:06.806114+00:00",
+  "version": "3.4.1",
+  "scheduler": "healthy",
+  "schedule": "0 7 * * *",
+  "next_run_utc": "2026-12-26T00:00:00Z",
+  "dag_sha256": "532d9c99f8221010bb386d3268c62a0594f3dce144211d9cf0ff1057db93852a",
+  "production": [
+    {
+      "dag_id": "student_stress_daily",
+      "dag_run_id": "manual__phase6_verify_1798170229",
+      "state": "success",
+      "start_date": "2026-12-25T03:43:50.696464Z",
+      "end_date": "2026-12-25T03:45:45.950656Z",
+      "run_type": "manual",
+      "run_after": "2026-12-25T03:43:49.321485Z",
+      "tasks": {
+        "validate_sources": {
+          "state": "success",
+          "try_number": 1,
+          "start_date": "2026-12-25T03:43:50.736221Z",
+          "end_date": "2026-12-25T03:44:10.547573Z",
+          "duration": 19.812
+        },
+        "load_and_publish": {
+          "state": "success",
+          "try_number": 1,
+          "start_date": "2026-12-25T03:44:10.686470Z",
+          "end_date": "2026-12-25T03:44:58.008141Z",
+          "duration": 47.322
+        },
+        "reconcile_warehouse": {
+          "state": "success",
+          "try_number": 1,
+          "start_date": "2026-12-25T03:44:58.908570Z",
+          "end_date": "2026-12-25T03:45:45.489352Z",
+          "duration": 46.58
+        }
+      },
+      "validated_files": 48,
+      "batch": {
+        "run": "cb266a4cc4234d459c42baee4ada60fc",
+        "mode": "unchanged",
+        "checks": 27,
+        "published": "edbcd9e316e34476b4730f4565bfa366",
+        "new_ledger_rows": {
+          "A_v2": 0,
+          "B_v1": 0,
+          "C_v1": 0,
+          "D_v2": 0,
+          "E_v2": 0,
+          "F_v1": 0
+        },
+        "inserted": {}
+      },
+      "quality": {
+        "verified": 27,
+        "submissions": 4247,
+        "cells": 81416,
+        "valid": 81409
+      }
+    },
+    {
+      "dag_id": "student_stress_daily",
+      "dag_run_id": "scheduled__2026-12-25T00:00:00+00:00",
+      "state": "success",
+      "start_date": "2026-12-25T03:41:38.041047Z",
+      "end_date": "2026-12-25T03:43:30.676839Z",
+      "run_type": "scheduled",
+      "run_after": "2026-12-25T00:00:00Z",
+      "tasks": {
+        "validate_sources": {
+          "state": "success",
+          "try_number": 3,
+          "start_date": "2026-12-25T03:41:38.253351Z",
+          "end_date": "2026-12-25T03:41:56.429095Z",
+          "duration": 18.176
+        },
+        "load_and_publish": {
+          "state": "success",
+          "try_number": 1,
+          "start_date": "2026-12-25T03:41:56.625189Z",
+          "end_date": "2026-12-25T03:42:45.551120Z",
+          "duration": 48.926
+        },
+        "reconcile_warehouse": {
+          "state": "success",
+          "try_number": 1,
+          "start_date": "2026-12-25T03:42:46.461156Z",
+          "end_date": "2026-12-25T03:43:30.143757Z",
+          "duration": 43.683
+        }
+      },
+      "validated_files": 48,
+      "batch": {
+        "run": "cdfab9f5190a455daa0936a550cf691c",
+        "mode": "unchanged",
+        "checks": 27,
+        "published": "edbcd9e316e34476b4730f4565bfa366",
+        "new_ledger_rows": {
+          "A_v2": 0,
+          "B_v1": 0,
+          "C_v1": 0,
+          "D_v2": 0,
+          "E_v2": 0,
+          "F_v1": 0
+        },
+        "inserted": {}
+      },
+      "quality": {
+        "verified": 27,
+        "submissions": 4247,
+        "cells": 81416,
+        "valid": 81409
+      }
+    }
+  ],
+  "drills": [
+    {
+      "dag_id": "student_stress_replay",
+      "dag_run_id": "manual__phase6_recover_1798170097",
+      "state": "success",
+      "start_date": "2026-12-25T03:42:36.304083Z",
+      "end_date": "2026-12-25T03:45:38.846336Z",
+      "run_type": "manual",
+      "run_after": "2026-12-25T03:41:37.820338Z",
+      "tasks": {
+        "replay_history": {
+          "state": "success",
+          "try_number": 1,
+          "start_date": "2026-12-25T03:43:35.684786Z",
+          "end_date": "2026-12-25T03:45:38.126806Z",
+          "duration": 122.442
+        },
+        "validation_drill": {
+          "state": "success",
+          "try_number": 2,
+          "start_date": "2026-12-25T03:43:11.562968Z",
+          "end_date": "2026-12-25T03:43:35.305792Z",
+          "duration": 23.743
+        }
+      },
+      "scenario": "recover",
+      "hash_rejections": 1,
+      "replay": {
+        "prefix": {
+          "fact_submission": 190,
+          "fact_answer": 3812,
+          "fact_import": 6
+        },
+        "increment": {
+          "fact_submission": 4057,
+          "fact_answer": 77604,
+          "fact_import": 6
+        },
+        "retry_inserts": 0,
+        "kept_prior_version_on_failure": true,
+        "reconciled_checks": 27,
+        "answer_cells": 81416
+      },
+      "production_pointer_unchanged": true
+    },
+    {
+      "dag_id": "student_stress_replay",
+      "dag_run_id": "manual__phase6_reject_1798170097",
+      "state": "failed",
+      "start_date": "2026-12-25T03:41:38.044373Z",
+      "end_date": "2026-12-25T03:42:35.918003Z",
+      "run_type": "manual",
+      "run_after": "2026-12-25T03:41:37.785885Z",
+      "tasks": {
+        "replay_history": {
+          "state": "upstream_failed",
+          "try_number": 0,
+          "start_date": "2026-12-25T03:42:35.471461Z",
+          "end_date": "2026-12-25T03:42:35.471461Z",
+          "duration": 0.0
+        },
+        "validation_drill": {
+          "state": "failed",
+          "try_number": 2,
+          "start_date": "2026-12-25T03:42:10.440164Z",
+          "end_date": "2026-12-25T03:42:34.551824Z",
+          "duration": 24.112
+        }
+      },
+      "scenario": "reject",
+      "hash_rejections": 2
+    }
+  ]
+}

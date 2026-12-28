@@ -1,0 +1,7 @@
+release_id,degree_basis,original_rows,retained,outside_ledger,submissions,excluded,cells,valid_answers,blanks,refusals,held_cells
+A_v2,individual,140,140,0,100,40,700,693,1,6,0
+B_v1,publisher,3000,3000,0,3000,0,48000,48000,0,0,6000
+C_v1,publisher,300,300,0,300,0,9000,9000,0,0,0
+D_v2,individual,1000,1000,0,847,153,23716,23716,0,0,0
+E_v2,stage_only,610,7,603,0,7,0,0,0,0,0
+F_v1,unknown,1100,1100,0,0,1100,0,0,0,0,0

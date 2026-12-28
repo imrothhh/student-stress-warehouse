@@ -1,0 +1,14 @@
+﻿field,outcome,factor,pairs,test,statistic,effect_name,effect,ci_low,ci_high,permutation_p,holm_p
+A03,A09,Peer pressure,100,Spearman,0.4092724,rho,0.4092724,0.220381,0.579099,7e-05,0.0007
+A04,A09,Academic pressure at home,100,Spearman,0.4404803,rho,0.4404803,0.261018,0.594708,1.5e-05,0.000165
+A05,A09,Study environment,99,Kruskal-Wallis,4.5749555,rank_eta_squared,0.0466832,,,0.101425,0.8114
+A06,A09,Coping choice,100,Kruskal-Wallis,1.2806539,rank_eta_squared,0.0129359,,,0.531155,1.0
+A08,A09,Academic competition,100,Spearman,0.4262097,rho,0.4262097,0.241626,0.592739,1e-05,0.00012
+C07,C09,Academic program,300,Kruskal-Wallis,37.3777144,rank_eta_squared,0.1250091,,,5e-06,6.5e-05
+C08,C09,Study year,300,Spearman,-0.0225349,rho,-0.0225349,-0.135204,0.092613,0.69815,1.0
+C12,C09,Feeling overwhelmed by workload,300,Spearman,0.0897987,rho,0.0897987,-0.023947,0.20349,0.12049,0.84343
+C15,C09,Social support,300,Spearman,-0.007945,rho,-0.007945,-0.125209,0.110728,0.89094,1.0
+C17,C09,Sleep duration per night,300,Spearman,-0.041635,rho,-0.041635,-0.157657,0.073066,0.471315,1.0
+C19,C09,Sleep quality,300,Spearman,-0.1624786,rho,-0.1624786,-0.273307,-0.047192,0.00491,0.04419
+C24,C09,Academic hours per day,300,Spearman,0.0502646,rho,0.0502646,-0.06482,0.163943,0.38574,1.0
+D05,D78,Study year,847,Spearman,-0.0302736,rho,-0.0302736,-0.098513,0.037156,0.379135,1.0

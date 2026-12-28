@@ -1,0 +1,28 @@
+{
+  "run": {
+    "dag_id": "student_stress_replay",
+    "run_id": "compose_recovery_20261225",
+    "state": "success",
+    "run_after": "2026-12-25T05:17:28.687641+00:00",
+    "logical_date": "",
+    "start_date": "2026-12-25T05:17:29.023677+00:00",
+    "end_date": "2026-12-25T05:18:06.202076+00:00"
+  },
+  "task_attempts": [
+    {
+      "task_id": "validation_drill",
+      "try_number": 1,
+      "state": "failed"
+    },
+    {
+      "task_id": "validation_drill",
+      "try_number": 2,
+      "state": "success"
+    },
+    {
+      "task_id": "replay_history",
+      "try_number": 1,
+      "state": "success"
+    }
+  ]
+}

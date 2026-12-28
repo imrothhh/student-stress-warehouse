@@ -1,0 +1,19 @@
+﻿Source,Check,Observed
+A,Undergraduate rows,100
+A,"Repeated undergraduate answer patterns after timestamp omitted, excess",7
+A,Undergraduate ratings 1 to 5 respectively,"[4, 8, 26, 39, 23]"
+B,"Raw vs release position-wise matching cells after trimming, timestamp omitted",54000
+B,Example score matches within 0.000001,7
+B,Label disagreements using observed split at 10 and 20,0
+B,Nonpositive scores,137
+C,Duplicate rows excluding question number,0
+C,Current stress ratings 4 or 5,79
+D,Undergraduate rows,847
+D,"Repeated 18-item profiles, excess",20
+D,CSV equals workbook after string conversion,True
+D,Academic item headers match codebook,True
+E,Stage 1 through 4,603
+E,Raw ordinal mapping equals encoded table,True
+E,Encoded matrix equals cluster inputs,True
+E,"Repeated encoded profiles, excess",2
+F,"Repeated predictor profiles, excess",0
