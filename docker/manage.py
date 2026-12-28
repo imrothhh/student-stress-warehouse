@@ -16,7 +16,7 @@ def main(action):
     if action == "refresh":
         execute("etl/run.py")
     if action in ("refresh", "analytics"):
-        for file in ("analysis", "workbook", "report", "verify"):
+        for file in ("analysis", "verify"):
             execute(f"analytics/{file}.py")
     if action == "verify":
         for file in ("database/verify.py", "orchestration/tasks.py"):

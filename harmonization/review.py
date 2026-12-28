@@ -328,7 +328,7 @@ def verify_results(tables, cohorts, dictionary, checks, panels, pairs):
 
 
 def save_workbook(sheets):
-    report_dir = ROOT / "reports/phase2"
+    report_dir = ROOT / ".runtime/exports/phase2"
     report_dir.mkdir(parents=True, exist_ok=True)
     with pd.ExcelWriter(report_dir/"Phase 2 audit.xlsx",engine="openpyxl") as writer:
         for name,frame in sheets.items():

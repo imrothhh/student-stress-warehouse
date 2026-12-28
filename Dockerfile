@@ -13,7 +13,7 @@ RUN /opt/project-python/bin/pip install --no-cache-dir \
     -r /tmp/database-requirements.txt -r /tmp/analytics-requirements.txt -r /tmp/app-requirements.txt
 WORKDIR /opt/project
 COPY --chown=airflow:root . /opt/project
-RUN mkdir -p .runtime/phase5 analytics/results etl/reports reports/phase7 \
+RUN mkdir -p .runtime/phase5 analytics/results etl/reports \
     && chown -R airflow:root /opt/project
 USER airflow
 RUN pip install --no-cache-dir "apache-airflow==3.4.1" "psycopg2-binary==2.9.11"

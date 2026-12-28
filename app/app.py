@@ -183,7 +183,5 @@ else:
     st.write("Displayed split counts and their complements each contain at least five responses. Some bands are combined and some breakdowns withheld. The tests use all valid pairs and the native response categories.")
     st.write("Thirteen exploratory tests use Holm adjustment. Confidence intervals are pointwise. Survey recruitment and overlapping responses can limit generalizability.")
     st.link_button("Browse source methodology",r["Release URL"])
-    st.download_button("Download findings PDF",(ROOT/"reports/phase7/Student stress findings.pdf").read_bytes(),
-                       file_name="Student stress findings.pdf",mime="application/pdf")
     st.caption("Internal academic review. The dashboard reads reviewed aggregate CSVs and checks their recorded hashes.")
 

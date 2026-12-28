@@ -124,7 +124,7 @@ sheets = {
 }
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
-report_dir = out.parent / "reports/phase1"
+report_dir = out.parent / ".runtime/exports/phase1"
 report_dir.mkdir(parents=True, exist_ok=True)
 with pd.ExcelWriter(report_dir/"Survey audit.xlsx", engine="openpyxl") as writer:
     for name, frame in sheets.items():

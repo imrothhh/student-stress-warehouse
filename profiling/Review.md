@@ -87,7 +87,7 @@ To repeat a download manually, open its linked release below. On Mendeley select
 - E ? [Student Psychological Stress Survey Dataset (University of Anbar, Iraq), v2](https://data.mendeley.com/datasets/428whwsk6c/2) ? Fatima Mukhtar  Hussen , Huda Muhannad  Ibrahim , Ahmed Adil Nafea ? CC BY 4.0
 - F ? [Student Stress Factors: A Comprehensive Analysis, v1](https://www.kaggle.com/datasets/rxnach/student-stress-factors-a-comprehensive-analysis) ? Chhabii ? Apache 2.0
 
-To reproduce profiling, open PowerShell in the project root and run `py profiling/profile.py` with pandas and openpyxl installed. The script reads local files and checks ZIP members and available publisher hashes. It regenerates [the workbook](../reports/phase1/Survey%20audit.xlsx), [file inventory](inventory.csv), [field statistics](columns.csv), [low-cardinality counts](distributions.csv), [checks](checks.csv) and [manifest](manifest.csv). Duplicate counts represent occurrences beyond the first. Distinct trimmed counts are diagnostic. The raw files were kept intact. Profiles contain no row-level respondent exports. Avoid publishing rare demographic combinations from future analyses.
+To reproduce profiling, open PowerShell in the project root and run `py profiling/profile.py` with pandas and openpyxl installed. The script reads local files and checks ZIP members and available publisher hashes. It regenerates [file inventory](inventory.csv), [field statistics](columns.csv), [low-cardinality counts](distributions.csv), [checks](checks.csv) and [manifest](manifest.csv). Duplicate counts represent occurrences beyond the first. Distinct trimmed counts are diagnostic. The raw files were kept intact. Profiles contain no row-level respondent exports. Avoid publishing rare demographic combinations from future analyses.
 
 ## Proposed Phase 2 for approval
 
@@ -98,3 +98,6 @@ To reproduce profiling, open PowerShell in the project root and run `py profilin
 5. **Return for sign-off.** Present the dictionary, mapping proposal, eligibility counts, scoring dependencies, decisions on repeated profiles and a list of permissible comparisons. Defer transformations, ingestion and platform development until approval.
 
 The decision requested now is whether the primary presentation may include author-described undergraduate cohorts alongside explicitly verified cohorts in separately labelled panels. Under the stricter alternative, only A and D qualify immediately.
+
+
+The CSV inventory, profiles, counts and manifest are the review artifacts. An explicitly rerun profiling workbook is kept under .runtime/exports/phase1, outside the submission.

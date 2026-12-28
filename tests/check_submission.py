@@ -8,7 +8,6 @@ import json
 import re
 import subprocess
 from urllib.parse import unquote, urlsplit
-import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,7 +23,7 @@ def main():
     for name in tracked:
         parts = Path(name).parts
         base = parts[-1]
-        assert parts[0] not in {"raw", ".runtime", "reference", ".ruff_cache"}, name
+        assert parts[0] not in {"raw", ".runtime", "reference", ".ruff_cache", "reports"}, name
         assert "__pycache__" not in parts, name
         assert not base.endswith((".pyc", ".dump")), name
         assert not (base == ".env" or base.startswith(".env.") and base != ".env.example"), name
@@ -93,23 +92,7 @@ def main():
     assert images >= 1, "No saved presentation charts"
     print(f"PASS: {len(cells)} executed notebook cells; {images} saved charts")
 
-    reports = [
-        "reports/Student_Stress_Project_Summary_Nin_Ponharoth.pdf",
-        "reports/phase7/Student stress findings.pdf",
-        "reports/phase7/Stress analysis.xlsx",
-        "reports/phase1/Survey audit.xlsx",
-        "reports/phase2/Phase 2 audit.xlsx",
-    ]
-    for name in reports:
-        assert name in names, f"Missing report: {name}"
-        content = (ROOT / name).read_bytes()
-        if name.endswith(".pdf"):
-            assert content.startswith(b"%PDF-") and b"%%EOF" in content[-1024:], name
-        else:
-            with zipfile.ZipFile(ROOT / name) as archive:
-                assert "xl/workbook.xml" in archive.namelist(), name
-                assert archive.testzip() is None, name
-    print("PASS: both PDFs and all three XLSX workbooks")
+    print("PASS: standalone report exports are excluded")
 
     for file, count in [("warehouse-checks.csv", 27), ("independent-checks.csv", 21)]:
         with (ROOT / "docker/evidence" / file).open(encoding="utf-8-sig") as stream:
@@ -119,7 +102,10 @@ def main():
         coverage = list(csv.DictReader(stream))
     assert sum(int(row["submissions"]) for row in coverage) == 4247
     assert sum(int(row["cells"]) for row in coverage) == 81416
-    print("PASS: archived 27 warehouse / 21 report checks and release denominators")
+    with (ROOT / "analytics/results/independent_checks.csv").open(encoding="utf-8-sig") as stream:
+        current = list(csv.DictReader(stream))
+    assert len(current) == 19 and all(row["result"] == "pass" for row in current)
+    print("PASS: current 19 data checks; archived warehouse checks and release denominators")
     print("Submission package checks passed. Live ETL and Docker integration require private raw data.")
 
 

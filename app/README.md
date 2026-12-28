@@ -12,7 +12,7 @@ The original survey shows its academic stress index. The sleep survey shows curr
 
 In academic comparisons for C and D, choose Study year and use the Academic group filter. This changes only that comparison and its denominator. The overview and exploratory tests continue to describe the whole eligible panel. Empty selections show instructions. Other topics have response-group filters where approved counts exist. A withheld C07 program breakdown remains withheld.
 
-The source page includes release attribution, license, collection limitations and the reviewed PDF. The pipeline page reads aggregate ETL events, with a link to the live Airflow UI. Its warehouse checks describe the Phase 7 verification timestamp. Refresh status rereads the files. It does not run the ETL or recompute statistics.
+The source page includes release attribution, license, collection limitations and source methodology. The pipeline page reads aggregate ETL events, with a link to the live Airflow UI. Its warehouse checks describe the Phase 7 verification timestamp. Refresh status rereads the files. It does not run the ETL or recompute statistics.
 
 ## Data and privacy controls
 
@@ -43,3 +43,6 @@ py -B tests/test_app.py
 ~~~
 
 AppTest documentation is available in the [Streamlit testing reference](https://docs.streamlit.io/develop/api-reference/app-testing/st.testing.v1.apptest).
+
+
+The Sources page links to the original datasets and methodology. It does not require a PDF download.

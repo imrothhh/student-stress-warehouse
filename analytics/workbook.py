@@ -12,7 +12,7 @@ from openpyxl.worksheet.properties import PageSetupProperties
 
 HERE = Path(__file__).resolve().parent
 RESULTS = HERE / "results"
-REPORTS = HERE.parent / "reports/phase7"
+REPORTS = HERE.parent / ".runtime/exports/phase7"
 NAVY = "103249"
 TEAL = "006C68"
 INK = "122F43"

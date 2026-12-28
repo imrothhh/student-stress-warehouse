@@ -10,6 +10,5 @@ reference
 .ruff_cache
 .streamlit
 notebooks
-reports/phase1
-reports/phase2
+reports/
 *.dump

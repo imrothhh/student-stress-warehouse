@@ -19,7 +19,6 @@ x-project: &project
     - dashboard-state:/opt/project/.runtime/dashboard
     - results:/opt/project/analytics/results
     - etl-reports:/opt/project/etl/reports
-    - research-reports:/opt/project/reports/phase7
   mem_limit: 3g
   cpus: 2
 
@@ -90,7 +89,6 @@ services:
       - dashboard-state:/opt/project/.runtime/dashboard
       - results:/opt/project/analytics/results
       - etl-reports:/opt/project/etl/reports
-      - research-reports:/opt/project/reports/phase7
       - airflow:/opt/airflow
     ports:
       - "127.0.0.1:${AIRFLOW_PORT:-8081}:8080"
@@ -118,7 +116,6 @@ services:
       - dashboard-state:/opt/project/.runtime/phase5:ro
       - results:/opt/project/analytics/results:ro
       - etl-reports:/opt/project/etl/reports:ro
-      - research-reports:/opt/project/reports/phase7:ro
     ports:
       - "127.0.0.1:${DASHBOARD_PORT:-8502}:8501"
     depends_on:
@@ -147,5 +144,4 @@ volumes:
   dashboard-state:
   results:
   etl-reports:
-  research-reports:
   airflow:

@@ -5,7 +5,7 @@
 
 For the presentation, start with one question from the original analysis. **How does reported competition relate to the academic stress rating?** A contains both a competition rating and a separately asked outcome. D asks whether grade competition is intense as one of its academic stress items. In D, show the distribution of that item. Calculating a total that contains the same item and then testing that item against the total would build part of the association into the calculation.
 
-[Open the Excel review](../reports/phase2/Phase%202%20audit.xlsx) · [Field dictionary and proposed targets](dictionary.csv) · [28 comparison decisions](compatibility.csv) · [Cohort audit](cohorts.csv) · [Validation code](review.py)
+· [Field dictionary and proposed targets](dictionary.csv) · [28 comparison decisions](compatibility.csv) · [Cohort audit](cohorts.csv) · [Validation code](review.py)
 
 ## 1. Eligibility and denominator rules
 
@@ -109,3 +109,6 @@ Run **py harmonization/review.py** from the project root with the Phase 1 inputs
 The local evidence includes the original CSV and Kaggle metadata, B's variable table and raw export, C's data dictionary, D's release CSV, questionnaire and codebook, E's questionnaire and paired workbooks, and F's release card. [Release inventory and licenses](../profiling/inventory.csv) · [Pinned inputs](../profiling/manifest.csv)
 
 **Decision for Phase 3.** Approve the four separate panels, individual EduMind stress items and the hold on the 3,000-row stress score. The next deliverables would be the PostgreSQL relationship diagram, normalized schema, constraints and historical import plan. Approval of those designs precedes any changes to a running database.
+
+
+The submission uses the CSV dictionary, cohorts and compatibility tables. An explicitly generated workbook is kept under .runtime/exports/phase2 and is not required by the pipeline or dashboard.

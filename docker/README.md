@@ -10,12 +10,12 @@ The ClickHouse executable runs inside the pipeline and Airflow containers. A sin
 flowchart LR
   Raw["Private, read-only raw surveys"] --> Bootstrap["bootstrap: schema and catalog"]
   PG["postgres: OLTP + separate Airflow metadata database"] --> Bootstrap
-  Bootstrap --> Initial["pipeline-init: ETL, analytics, reports, independent verification"]
+  Bootstrap --> Initial["pipeline-init: ETL, analytics, independent verification"]
   Initial --> Airflow["airflow: daily orchestration"]
   Initial --> Dashboard["dashboard: verified aggregates"]
   Airflow --> ETL["validate ? load ? reconcile ? refresh analytics"]
   ETL --> CH["ClickHouse Local versioned volume"]
-  ETL --> Results["Aggregate results + research reports"]
+  ETL --> Results["Verified aggregate results"]
   Results --> Dashboard
   ETL --> Marker["Public version marker only"]
   Marker --> Dashboard
@@ -25,12 +25,12 @@ flowchart LR
 | --- | --- | --- |
 | postgres | PostgreSQL 16; separate operational and Airflow metadata databases and logins | Internal Compose network only |
 | bootstrap | Validate pinned files; initialize dedicated databases, restricted roles and catalog | One-shot job |
-| pipeline-init | Idempotent import, warehouse publication, analysis, PDF/XLSX and 21 independent checks | One-shot job |
+| pipeline-init | Idempotent import, warehouse publication, analysis and 19 independent data/statistical checks | One-shot job |
 | airflow | Airflow 3.4.1 standalone process supervisor, LocalExecutor and PostgreSQL metadata | localhost:8081 |
 | dashboard | Streamlit; no raw survey mount, warehouse rows, or database credentials | localhost:8502 |
 | tools | Explicit verification, analysis refresh and replay commands | Optional tools profile |
 
-The project image pins Airflow 3.4.1 / Python 3.12 and ClickHouse 26.12.6.9, with the existing pinned Python requirements in an isolated virtual environment. Linux reports use Liberation Sans; Windows reports retain Calibri. The application and dataset mappings remain the same.
+The project image pins Airflow 3.4.1 / Python 3.12 and ClickHouse 26.12.6.9, with the existing pinned Python requirements in an isolated virtual environment. Standalone document generation is not part of startup or the daily DAG. The application and dataset mappings remain the same.
 
 ## First start
 
@@ -113,7 +113,7 @@ Normal `down` preserves named volumes. Do not add `--volumes` when preserving yo
 
 Project source, Compose files and raw inputs remain on drive D. Docker stores images and named volumes inside its Linux-managed storage. With the installed WSL Engine this is `/var/lib/docker` and containerd storage in Ubuntu-24.04, whose virtual disk currently resides on drive C. This differs from the native D-drive warehouse. Relocating the WSL virtual disk is a separate storage operation; do not move Docker's internal files through Windows Explorer.
 
-Named volumes persist PostgreSQL data, private ClickHouse snapshots, aggregate results, ETL history, research reports, Airflow metadata/logs, and a separate dashboard version marker. The dashboard mounts only aggregates, reports, aggregate ETL history and that marker read-only. Source code is baked into the image; raw files and local credentials are excluded from the image build context.
+Named volumes persist PostgreSQL data, private ClickHouse snapshots, aggregate results, ETL history, Airflow metadata/logs, and a separate dashboard version marker. The dashboard mounts only aggregates, aggregate ETL history and that marker read-only. Source code is baked into the image; raw files and local credentials are excluded from the image build context.
 
 The database administrator credential is supplied only to bootstrap. Pipeline tasks use an insert-restricted operational login. Airflow metadata has its own database owner. Changing passwords in `.env` does not rotate an existing PostgreSQL role; preserve the initialized credentials unless performing an explicit database rotation.
 
@@ -127,3 +127,8 @@ This is a localhost coursework deployment with SimpleAuthManager and a process s
 - [Lecturer's reference lab](https://github.com/ChanthanDINA/loan-data-warehouse-cdc-hybrid)
 
 Actual verification results are recorded in [evidence](evidence/) after execution. Prior native deployment evidence remains in its original folders.
+
+
+## No standalone reports
+
+The stack does not mount a research-report volume or create the root reports directory. Startup and daily analysis run data validation only. The historical 25 December evidence retains 21 checks; two inspected document exports that are no longer required.

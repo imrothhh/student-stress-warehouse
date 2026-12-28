@@ -13,3 +13,6 @@ __pycache__/
 .streamlit/secrets.toml
 .ipynb_checkpoints/
 *.dump
+
+# Standalone report exports are excluded.
+/reports/
